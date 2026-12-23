@@ -1,0 +1,4336 @@
+{
+ "game": "死月妖花～四月八日～ livenyan 移植版 简体中文汉化覆盖层",
+ "file_count": 866,
+ "files": [
+  {
+   "name": "0000001E.lsb",
+   "bytes": 943364,
+   "sha256": "f5c4bb35a91491edaa8540ed559dcd1bce288d01f3b3711efcf8716beb73f251"
+  },
+  {
+   "name": "00000024.lsb",
+   "bytes": 97863,
+   "sha256": "42a61ee181b4f8828a6adef14ab5d0b27eb03a894616c889303006c6574a1d03"
+  },
+  {
+   "name": "000000F2.lsb",
+   "bytes": 185364,
+   "sha256": "850a68fa1c7c551faf6e8845119c940157bf59543fd042455fc7496b4f119423"
+  },
+  {
+   "name": "000001DB.lsb",
+   "bytes": 156641,
+   "sha256": "cd3cdc270c19e305c983b4e3e96d0646fae0a1d65a47fa22338cdb5709712180"
+  },
+  {
+   "name": "000001DD.lsb",
+   "bytes": 77579,
+   "sha256": "57a5d3215906f4ab1a00b21b86e88aa5590a340a09550a81476bb8506f58ac58"
+  },
+  {
+   "name": "000001DF.lsb",
+   "bytes": 98700,
+   "sha256": "e00c571c5f19165c2f9e938c81bab220019f186868d7e0cacc1d8330a61b8a9b"
+  },
+  {
+   "name": "000001E1.lsb",
+   "bytes": 98135,
+   "sha256": "c3ba89f6701dbb482026cbe38e4aac9329d1e26eeb3e0a1550dafade8b352d97"
+  },
+  {
+   "name": "000001E3.lsb",
+   "bytes": 153256,
+   "sha256": "eb722b462b5b39434ac5ebc919ff8b5785763163857e70d410d816cb20d54f6b"
+  },
+  {
+   "name": "000001E5.lsb",
+   "bytes": 96783,
+   "sha256": "8227aadaeb1009736b8757851b8434671d11c5e7374a67fc9dd8caf9b70ba1a8"
+  },
+  {
+   "name": "000001E7.lsb",
+   "bytes": 52557,
+   "sha256": "8d1aeb288d639044d2f350361beac838fe2036e4a22dec9d95a89bab8d231105"
+  },
+  {
+   "name": "0000020B.lsb",
+   "bytes": 63311,
+   "sha256": "f1769b6f8becd5e2867755aeacb8e29944e13fb8a3805a22a5bdbec4d6bfd42b"
+  },
+  {
+   "name": "0000020D.lsb",
+   "bytes": 60757,
+   "sha256": "024dfb785609880244247f347524220c8880871ec213f3fae7805411e2d6f430"
+  },
+  {
+   "name": "000002F6.lsb",
+   "bytes": 57923,
+   "sha256": "d984dd551bd0e93a0446ce1794b5ca77d2eeb5dc063cd4083573b6fa014e8f1e"
+  },
+  {
+   "name": "000002F8.lsb",
+   "bytes": 63549,
+   "sha256": "c680e2ae8df4a2b4fb1b9f3e78df2eef23644979ad2675cdd966301def65ad94"
+  },
+  {
+   "name": "000002FA.lsb",
+   "bytes": 59356,
+   "sha256": "9bc13f1dc7afa72c413a207603d84cf63b2fc9b2c58d3ab7992e7261a2c09e22"
+  },
+  {
+   "name": "0000033D.lsb",
+   "bytes": 45923,
+   "sha256": "9451b1cbbbbbc24f89de029c9b69c45880a64541e952ffb950cc72191920629a"
+  },
+  {
+   "name": "0000034C.lsb",
+   "bytes": 221291,
+   "sha256": "278c796b0ad23e74597fa47bd5a63fe84eeaf364a7120ca3f87ad22cb8a57ddd"
+  },
+  {
+   "name": "00000366.lsb",
+   "bytes": 58173,
+   "sha256": "64c92a2d753acdc7ed1024d12e673f003e78ae9f42521b276a2a6e6cadb843bd"
+  },
+  {
+   "name": "0000037D.lsb",
+   "bytes": 45914,
+   "sha256": "b4c70083abcc3dc9e3232900f0ea9c2dfac5fa559f0f625628dc1390cc730626"
+  },
+  {
+   "name": "000003A8.lsb",
+   "bytes": 13735,
+   "sha256": "7592651f982d55e87f281498ccc1f988f17ed6d7089db70dd4aac25c1f7bbe16"
+  },
+  {
+   "name": "000003AE.lsb",
+   "bytes": 16407,
+   "sha256": "39c6c1cebc08cc558a90fa09ecc247e2e59c1b62928ecc6fa49208fe3f8911d6"
+  },
+  {
+   "name": "000003B4.lsb",
+   "bytes": 22878,
+   "sha256": "ded3bdb8ba78e83bd9797bfb788b437305f8770ab66923eb9dc304969df12ae6"
+  },
+  {
+   "name": "000003BC.lsb",
+   "bytes": 10066,
+   "sha256": "2a1010f6c103e3d721df9222a3962a99c26b6c53dcf815ca2bb47777ebdf88d1"
+  },
+  {
+   "name": "00000460.lsb",
+   "bytes": 25602,
+   "sha256": "c7455547065523c356c9aa4700b786dc9c6505bdaf4765e785dd58dc89531efa"
+  },
+  {
+   "name": "00000473.lsb",
+   "bytes": 39005,
+   "sha256": "4f99f05849653c3ea8658f79e16f9e4fbb5cead1d6113bfcec8b58057a143c45"
+  },
+  {
+   "name": "00000488.lsb",
+   "bytes": 75867,
+   "sha256": "0f3eda8139b0886ea6b1c188c3d306d531963024867e1108efd891f9c43ee83a"
+  },
+  {
+   "name": "000004A7.lsb",
+   "bytes": 61862,
+   "sha256": "aa722047b66af6d455f7bf5171bdd2b3f52a99a7a1c704642e4c955ae4a73c65"
+  },
+  {
+   "name": "000004BB.lsb",
+   "bytes": 65143,
+   "sha256": "ccf4a43b9e67ac2789d7a01a82dd1df9474df07551957e0e531be63a8f6360dc"
+  },
+  {
+   "name": "000004CF.lsb",
+   "bytes": 77354,
+   "sha256": "6c7594aac81248202461f42480f1a3d2ec43287ff5d4dd65275fe141c4fdb36e"
+  },
+  {
+   "name": "000004E3.lsb",
+   "bytes": 113288,
+   "sha256": "fdb9b930a8142ad0309615baa50f18aa0a581398dcd099314511926ca1a887ed"
+  },
+  {
+   "name": "000004F9.lsb",
+   "bytes": 70610,
+   "sha256": "c291ca3755510df5e6e41141eff54230be986322d14b65445277fec94032a6fa"
+  },
+  {
+   "name": "0000050E.lsb",
+   "bytes": 89576,
+   "sha256": "b3fda1e02590490161b2d73c13de7e95945effaf4bb1b47675bd1f51fb630f0c"
+  },
+  {
+   "name": "00000522.lsb",
+   "bytes": 71069,
+   "sha256": "3002aa18027caff31e1841c47fdce63c7803c5e0300db1e2a2cfc0ee2a749b03"
+  },
+  {
+   "name": "00000538.lsb",
+   "bytes": 89105,
+   "sha256": "3f7c9c950f2629a576692e70db0ddc1c92bb969d50c9064cb70ff6af67365093"
+  },
+  {
+   "name": "00000550.lsb",
+   "bytes": 76892,
+   "sha256": "ae223b3af3ba5944c0533d8e22a9ceff0b8b48c9c71f2c4b6c45958c7cdee878"
+  },
+  {
+   "name": "00000564.lsb",
+   "bytes": 97595,
+   "sha256": "eac630cdeee7bd4e6e816039d9fafce0f079cc72e29fb1e23ce90874f74b9ee0"
+  },
+  {
+   "name": "0000057B.lsb",
+   "bytes": 51128,
+   "sha256": "5c691bd31d7216390a4cf9bb66069f31881f1d854e1afbd340839f0376fbd1e1"
+  },
+  {
+   "name": "00000595.lsb",
+   "bytes": 64607,
+   "sha256": "bd37f73e471b7cb6dfcb3fd51e096fdc420e22b39fab567032476b6392eddf65"
+  },
+  {
+   "name": "000005AC.lsb",
+   "bytes": 61055,
+   "sha256": "7e587963c459bb78eddee0b0ea10e02eb69ffdb15fbaf0e428b107ead8fc948a"
+  },
+  {
+   "name": "000005C1.lsb",
+   "bytes": 231896,
+   "sha256": "ad0bbb99da6631c6fa317420921b2cfc2e69b424a77340071d14bdc37673b361"
+  },
+  {
+   "name": "000005D6.lsb",
+   "bytes": 84039,
+   "sha256": "27ab801cf6b9b08776e96c65a57010430d79b76a9c5eb4c3d78de23260b9e00f"
+  },
+  {
+   "name": "000005EB.lsb",
+   "bytes": 51319,
+   "sha256": "9f66e2683bed53ccb91eaaf8b0499e3b26f3ac3d29a4972789449e758e74fe96"
+  },
+  {
+   "name": "00000600.lsb",
+   "bytes": 65338,
+   "sha256": "eb92e249de822e89e49f883fd2ed1fd7d228773386904011b976d82529423f87"
+  },
+  {
+   "name": "00000617.lsb",
+   "bytes": 121418,
+   "sha256": "674b92a680725d189505e1563ba26366189b9cf1c04363e500aae9b1a1b94e01"
+  },
+  {
+   "name": "0000062C.lsb",
+   "bytes": 109434,
+   "sha256": "e4ae7cb041a95f61047f1f89cf0f4c5450410b48ef4f2ea065faf6f5e7ac723a"
+  },
+  {
+   "name": "00000641.lsb",
+   "bytes": 82330,
+   "sha256": "79d3134520d945c4528cfa6448d5e2d33ddb80622b673020704810a2c969835e"
+  },
+  {
+   "name": "00000656.lsb",
+   "bytes": 105837,
+   "sha256": "8c37e501f6d7ed16f0707c2195ccbd9f2e2cd10d71e68e9e8dd0aa5b4ef00378"
+  },
+  {
+   "name": "0000066B.lsb",
+   "bytes": 32908,
+   "sha256": "e112d5dcf507b945c553d50bdef201b4e45f689397a04dccbe494d518331c453"
+  },
+  {
+   "name": "00000682.lsb",
+   "bytes": 107977,
+   "sha256": "4c49ebbdedcd9a544007a11ea0e478752c9b89b6b7480929d4bdbc8c6a9921dc"
+  },
+  {
+   "name": "00000697.lsb",
+   "bytes": 102993,
+   "sha256": "f2f5d08a8b968a1fa2a9cb0223dc2c4241c4882b3f5e799daa6642d32cbaf1d9"
+  },
+  {
+   "name": "000006B2.lsb",
+   "bytes": 64652,
+   "sha256": "eced367a79c30832931d2d2b1f3fe3d393604ba40ec69dda44533ed4b5c6de4c"
+  },
+  {
+   "name": "000006C9.lsb",
+   "bytes": 85218,
+   "sha256": "c8193787acbd1ebee3578f090116079e87edea4fa4eb46fe9494bcb6909bad64"
+  },
+  {
+   "name": "000006E0.lsb",
+   "bytes": 102198,
+   "sha256": "3d32c2972d8c2ddf40a09c97685545c48eec66dca58b775800f03f230e5d82e9"
+  },
+  {
+   "name": "000006F9.lsb",
+   "bytes": 165371,
+   "sha256": "a3d17a71a0665b6fdf990b6643adf85174a0aa7e60c65c73c9922f15c2c7ef55"
+  },
+  {
+   "name": "00000716.lsb",
+   "bytes": 68039,
+   "sha256": "8017bacd35560d4dcde6a7c3b54a003113d7576dcb5e8a3b7f4511ca615ae00f"
+  },
+  {
+   "name": "00000731.lsb",
+   "bytes": 69486,
+   "sha256": "bec5ce7da983c3d42bbd6d174120dc077717d531b4dded88d770751faaceeba3"
+  },
+  {
+   "name": "00000749.lsb",
+   "bytes": 72637,
+   "sha256": "1bbc8d769755d53782efbd022444bd40c48da853c9e2a58bac443025522f4469"
+  },
+  {
+   "name": "00000761.lsb",
+   "bytes": 85453,
+   "sha256": "79b78ffcbab8bfda78f79bdc43fe193bad739db7639acaab15f4bcf8d09077c0"
+  },
+  {
+   "name": "00000779.lsb",
+   "bytes": 76733,
+   "sha256": "0aaf11e69bb85fc2c9c202ef392ef7cfc8948c95fc1f1f455edc5c2b86f2d4f4"
+  },
+  {
+   "name": "000007A5.lsb",
+   "bytes": 90748,
+   "sha256": "cd5487f93aa21a31ed2304670dff46dec81a8cb7a5a78d02f59baea71905d952"
+  },
+  {
+   "name": "000007BC.lsb",
+   "bytes": 129211,
+   "sha256": "0cdc1722813360b6a70eabe10ef79fa7b745864d6350d721a2faf37b3fe6bd32"
+  },
+  {
+   "name": "000007D3.lsb",
+   "bytes": 150226,
+   "sha256": "d66c1f00822ad636595c7835b47de583aefa53e4090c0c296e51c90cc82932d6"
+  },
+  {
+   "name": "000007EA.lsb",
+   "bytes": 108643,
+   "sha256": "f1841d316a3493cc7e6882fa301e715800a61982e13d53d792d897aaa5094ef9"
+  },
+  {
+   "name": "00000801.lsb",
+   "bytes": 83081,
+   "sha256": "3ad3a1db1a014f00ca40ac6143c37b7482f9a02098c0c837d492db65218c8abe"
+  },
+  {
+   "name": "00000818.lsb",
+   "bytes": 104140,
+   "sha256": "ccb95a2bbaf39fd87de531ddb82d95604a842d6a54b5788d81c0769e32fea3a5"
+  },
+  {
+   "name": "0000082F.lsb",
+   "bytes": 107418,
+   "sha256": "b748826754e9b3071a798bf42564df1b735bc20eb4e8978b8188071a2347ba13"
+  },
+  {
+   "name": "00000846.lsb",
+   "bytes": 75021,
+   "sha256": "7fa2dd30bc38529b607c7b71c443a66daee7eb51d9c156bfdd66dc00fc96fb56"
+  },
+  {
+   "name": "0000085D.lsb",
+   "bytes": 81089,
+   "sha256": "3ef514fd1c7fe8240a3ddb4f972f8e9e4c266a9d0d9fdebfc7f266efb67279b7"
+  },
+  {
+   "name": "00000874.lsb",
+   "bytes": 54534,
+   "sha256": "32a48d734be2aae26b4fded267c361d70c8942bf4433b2832f4f62662dd0aba5"
+  },
+  {
+   "name": "0000088B.lsb",
+   "bytes": 72506,
+   "sha256": "80bf53a1cb5ebba8648b8b473dfe6cb6023d30a41276a502121bae8162b197e5"
+  },
+  {
+   "name": "000008A2.lsb",
+   "bytes": 104420,
+   "sha256": "e5f9d1780cf9a3bef62027b5771eaef318651a153af55591e4e91842b76b4626"
+  },
+  {
+   "name": "000008B9.lsb",
+   "bytes": 148029,
+   "sha256": "69a07060b005961e3de6f45b3b1506b0488eace90c72403d5fc2e7b289c68939"
+  },
+  {
+   "name": "000008D0.lsb",
+   "bytes": 99371,
+   "sha256": "73374dcbb1d3cebe7f4248b9c7362e5fbbcbfb1d44e470a50b0d1444e8438162"
+  },
+  {
+   "name": "000008E8.lsb",
+   "bytes": 135946,
+   "sha256": "13a31be60aee0889a40adc5a185b20440e028544f0bc43af5e4f6bad540c6e82"
+  },
+  {
+   "name": "00000900.lsb",
+   "bytes": 25642,
+   "sha256": "914c7151a9817aec65e20a85e828933086d0331fee82a51316740c8f986236b3"
+  },
+  {
+   "name": "00000916.lsb",
+   "bytes": 78783,
+   "sha256": "41ba8fb063957a7d7aa095f714ff9483c320b549844e2bece1a4aa50f8ee5033"
+  },
+  {
+   "name": "0000092D.lsb",
+   "bytes": 77826,
+   "sha256": "8a439d3f2ef7e90b6bee84157541cf83a8cfafb63e6f9b468818cb4249daa02f"
+  },
+  {
+   "name": "00000944.lsb",
+   "bytes": 107939,
+   "sha256": "08bde60d6d0434e3d08df9f6b2fc52aea4da269105c8d4778239a246ed1af57a"
+  },
+  {
+   "name": "0000095B.lsb",
+   "bytes": 132150,
+   "sha256": "1dc0663b00eafd1cce9d24682bc1878c50dec663f5659cee87eda1909eab2b15"
+  },
+  {
+   "name": "00000972.lsb",
+   "bytes": 90415,
+   "sha256": "02c93a1139532ee7556034f734c08549ca5ad1891598086b158131b7fdfe28aa"
+  },
+  {
+   "name": "00000989.lsb",
+   "bytes": 70184,
+   "sha256": "885d01c0fc98c68dba73513a69c74919aa9b2b032677715953a4daee1205be85"
+  },
+  {
+   "name": "000009A0.lsb",
+   "bytes": 104565,
+   "sha256": "b83de4b65e2cd008471c8c3f45cac4dcbae6d4e0b608e13cdcfef33bcb5f972c"
+  },
+  {
+   "name": "000009B7.lsb",
+   "bytes": 86779,
+   "sha256": "22b7c2f5a167b410475b61515df9fb6d7bfc1757945b7c44bda467acc1dbdb52"
+  },
+  {
+   "name": "000009CF.lsb",
+   "bytes": 35409,
+   "sha256": "0da0ed5adff36cdfa68f00c9f0dd28009d48988642a6bd6dfa1147de2dcd900e"
+  },
+  {
+   "name": "000009E6.lsb",
+   "bytes": 50221,
+   "sha256": "199e818b31dd4192c3b981b9d9953be4652ba09cff292e7d9e2498f67656ebea"
+  },
+  {
+   "name": "000009FE.lsb",
+   "bytes": 80129,
+   "sha256": "f2b1e260e2482d4233a34e9a9add47aeaa269633a72d5a517397d0d5e57353df"
+  },
+  {
+   "name": "00000A18.lsb",
+   "bytes": 133169,
+   "sha256": "13a10c309c629225fc2bbb76d092d04f4236db5015cef647dbd7cd7a7c34d8f7"
+  },
+  {
+   "name": "00000A30.lsb",
+   "bytes": 106917,
+   "sha256": "fc041b5afe9234516aa12ae671bf98dbecc1714aff4a78235ed85b1713c78f34"
+  },
+  {
+   "name": "00000A48.lsb",
+   "bytes": 67629,
+   "sha256": "97b1bd9831217bf33db53274be58d3547dd1192e14f4bd009469663f60c86c1f"
+  },
+  {
+   "name": "00000A62.lsb",
+   "bytes": 102837,
+   "sha256": "56d1bbc80dc19d535a9b498fe5dc6845ce0077dc63e8024447e26ea55c8bad30"
+  },
+  {
+   "name": "00000A7C.lsb",
+   "bytes": 48742,
+   "sha256": "a3e998f72723288e19fde800b5b282e55591cae7049db0c6656082d2a62a0aea"
+  },
+  {
+   "name": "00000A94.lsb",
+   "bytes": 119956,
+   "sha256": "2cc52c43c89e4a1a893f9f93806223b023375f08d40e19860300d073f660b14c"
+  },
+  {
+   "name": "00000AAC.lsb",
+   "bytes": 84285,
+   "sha256": "95641fc6ec3523ee443c6a4f50f780620cfa5284873c3f9985930b1e2133d336"
+  },
+  {
+   "name": "00000AC4.lsb",
+   "bytes": 87981,
+   "sha256": "94161161a2fc5297c3115ea60efaceb3db745cf8c8417d89f5d29da82eb4a7f1"
+  },
+  {
+   "name": "00000ADE.lsb",
+   "bytes": 77474,
+   "sha256": "275cab65cf7321ccf33f4e6b47da12115dffcf9ea292ad7c810aecbd135e4549"
+  },
+  {
+   "name": "00000AF7.lsb",
+   "bytes": 71020,
+   "sha256": "46db74aeaea96bb768c16a5745222f2ce154640a8314accbba8a6e22fcdae64c"
+  },
+  {
+   "name": "00000B0F.lsb",
+   "bytes": 95856,
+   "sha256": "806613fdb2a0a5b30cec66c3d16152f3de9e83ee0ffdb9be9638df128515b8bc"
+  },
+  {
+   "name": "00000B27.lsb",
+   "bytes": 68792,
+   "sha256": "ddb9d941232ae3eba7c1b17b90d1557eb00fa6cdc5aa0ad328c26a8352b50a75"
+  },
+  {
+   "name": "00000B3F.lsb",
+   "bytes": 57546,
+   "sha256": "ce4ed7e35b304ef6694dfed4967ad929e170eea1226aa7cbd8d309e3cfe5b658"
+  },
+  {
+   "name": "00000B57.lsb",
+   "bytes": 100723,
+   "sha256": "3d08c9ddbedd29a93d2b7460408e058829fb73156366ddc32ba5977602f63ca8"
+  },
+  {
+   "name": "00000B6F.lsb",
+   "bytes": 93929,
+   "sha256": "4ebf56bfe54f058736dede7e61345a41d375ec4145e89de4f8eac877cd57ceb4"
+  },
+  {
+   "name": "00000B87.lsb",
+   "bytes": 98287,
+   "sha256": "334d0413360767a2e5ed64730dd66d2e0e4b39cf09add81bb59f905fa13069ef"
+  },
+  {
+   "name": "00000B9F.lsb",
+   "bytes": 134643,
+   "sha256": "06de9d4a5ff87145bc097f850482a5e137bc531a7e287873868384f7097169a1"
+  },
+  {
+   "name": "00000BB7.lsb",
+   "bytes": 112885,
+   "sha256": "d10d0335b8cab3d70c2ebf12996970d478984861d4d71ccbfec6ddb25e6712c9"
+  },
+  {
+   "name": "00000BD6.lsb",
+   "bytes": 74300,
+   "sha256": "ff51186f8188f6ef83b091e01daafc33b81747e998b8a216762df9e5cb26620d"
+  },
+  {
+   "name": "00000BED.lsb",
+   "bytes": 93730,
+   "sha256": "2d6fa61cd131a632cf52d2b19a9094c5f56d8f88e11f79b8553d1334ce16ce65"
+  },
+  {
+   "name": "00000C08.lsb",
+   "bytes": 103449,
+   "sha256": "ac94242a7b65f14a60c4a3256e252fc4867e4796c37142f36a604f1eb29c3ec9"
+  },
+  {
+   "name": "00000C21.lsb",
+   "bytes": 96070,
+   "sha256": "a59ff9b8859a1700156b21844c4be1460911f101ff4893dc7bec9d3d6003e8a8"
+  },
+  {
+   "name": "00000C38.lsb",
+   "bytes": 61248,
+   "sha256": "b6dd934675abcaf55f6bbfd8a692cff219f5b6fe01627eccc3ed53ae1afa5f31"
+  },
+  {
+   "name": "00000C50.lsb",
+   "bytes": 73412,
+   "sha256": "3860a3f8d24af738b1311726b97a035a63d1b34b90fd5b716b5dd41d67600385"
+  },
+  {
+   "name": "00000C68.lsb",
+   "bytes": 84148,
+   "sha256": "4e741c9cd82955ba96f4da733d6ebace649d7fd7bd3bd608d2877f9e72f29aad"
+  },
+  {
+   "name": "00000C81.lsb",
+   "bytes": 36679,
+   "sha256": "1fa8cbc6c2fa56325917483f858548113428ebea90ec06cab9ba9991ea308234"
+  },
+  {
+   "name": "00000CB3.lsb",
+   "bytes": 38219,
+   "sha256": "e449ddbdcf91c9cab85ab3918b447fcd2279c1c84e32e56c60e07626b76efb77"
+  },
+  {
+   "name": "00000CCA.lsb",
+   "bytes": 18462,
+   "sha256": "f2e81aa6c4b6667501ed53b4a1672c09957d7a6e66ef8dae6b14b3bef95920f2"
+  },
+  {
+   "name": "00000CE3.lsb",
+   "bytes": 97751,
+   "sha256": "07ffe167c89c223e239e0f6f54f00f5186a227bf46b8b075c587311813af0f56"
+  },
+  {
+   "name": "00000CFA.lsb",
+   "bytes": 173922,
+   "sha256": "d9f199167ccce3cadb7e2d1a3b21d77307560150ad1110f2e2e110c1628f040e"
+  },
+  {
+   "name": "00000D11.lsb",
+   "bytes": 71264,
+   "sha256": "8ee0c84c3e9ff0b7cd0822868ed898635a4b3bf02d69916c37a960c38296df9f"
+  },
+  {
+   "name": "00000D29.lsb",
+   "bytes": 99117,
+   "sha256": "51681202719b06e63e068f9473bfc56d0646a87a381e28463e56dffa4969a41a"
+  },
+  {
+   "name": "00000D41.lsb",
+   "bytes": 108801,
+   "sha256": "77943dece4612788c059e1a91a0b508b23cd7105b4f519b4356ef34dc754d103"
+  },
+  {
+   "name": "00000D59.lsb",
+   "bytes": 109662,
+   "sha256": "05c100a6e4efa0e55b3be0273899192c5484e58efa64260cad468d178c69bd7a"
+  },
+  {
+   "name": "00000D71.lsb",
+   "bytes": 48764,
+   "sha256": "5d467775746d3cc5c43fa56c6d2374c8ff20922ee4e9c58b69855dff49f654ff"
+  },
+  {
+   "name": "00000D89.lsb",
+   "bytes": 72237,
+   "sha256": "0a1402cfc5448f2019cd3aedb24a3e7392ad86a44974665f6f79fa4db3dbc30e"
+  },
+  {
+   "name": "00000DA1.lsb",
+   "bytes": 123113,
+   "sha256": "b7cfab25acd1c0440f3e3d6e2e7b8008641297368fe11d20c8bdccde4df03402"
+  },
+  {
+   "name": "00000DB9.lsb",
+   "bytes": 70169,
+   "sha256": "931b483181bd691b270678d824628a1f3c14810136405294be364bf3fe96fb21"
+  },
+  {
+   "name": "00000DD1.lsb",
+   "bytes": 99124,
+   "sha256": "23aad921b00878cf2c5a72accc0532088356c28d1482a48199836756b45c4fec"
+  },
+  {
+   "name": "00000DE9.lsb",
+   "bytes": 108000,
+   "sha256": "1cede3d8e6a7ecaae314f221d0fd4544fdfa0159ed69a6f811a97f9c08836cc1"
+  },
+  {
+   "name": "00000E01.lsb",
+   "bytes": 87033,
+   "sha256": "cf3bf06f20a7f7e9c1acf50591b44099d0b50af0b7cb4800429056b66a302b08"
+  },
+  {
+   "name": "00000E19.lsb",
+   "bytes": 92111,
+   "sha256": "bf1ce1b65185b13f09e4b0dea063592acc084b07905415a1c15644cc64741472"
+  },
+  {
+   "name": "00000E31.lsb",
+   "bytes": 51087,
+   "sha256": "76888f6be8f8e29ce4142f99d2ef166994b0099f4d114753ceb47cf30fa45c2a"
+  },
+  {
+   "name": "00000E49.lsb",
+   "bytes": 90104,
+   "sha256": "88bc7a13b31bee9da1c4e7a0dd3ad729afc0a6944189c1bb587bac2799caacc6"
+  },
+  {
+   "name": "00000E61.lsb",
+   "bytes": 87105,
+   "sha256": "f6316dfb588c3edf69bf2050e0627edf15203c87af45ecadcbe21c041bf20033"
+  },
+  {
+   "name": "00000E7B.lsb",
+   "bytes": 1103159,
+   "sha256": "32410674179ee7688dcb51af5e1034166e72f9b7e064e57916a00c30a85d974c"
+  },
+  {
+   "name": "00000E95.lsb",
+   "bytes": 111838,
+   "sha256": "dd7dc544280f20079670f7dc122cfcde74e08d7f4bf61a936a7cb62542a25ef0"
+  },
+  {
+   "name": "00000EAF.lsb",
+   "bytes": 976553,
+   "sha256": "df99ae63d2fac33aaaff00c848e74b68ab34e581f97de9eb56ac7a053a4087ef"
+  },
+  {
+   "name": "00000EC7.lsb",
+   "bytes": 114570,
+   "sha256": "c6472a42465a2000adc5a5ef4741f1ad954bafa8c1f0da030db9643bbdf3fea3"
+  },
+  {
+   "name": "00000EDF.lsb",
+   "bytes": 1321116,
+   "sha256": "4f5c121261317218f52aabb209ec9d4e8ed921516e82509cd55577edca0007e8"
+  },
+  {
+   "name": "00000EF6.lsb",
+   "bytes": 1146938,
+   "sha256": "6cab80e47317ec41d15b57979421da348d4a1b199e7bc93b84828d1a7b881946"
+  },
+  {
+   "name": "00000F0D.lsb",
+   "bytes": 1099799,
+   "sha256": "ea0fa305e1859cdfdbc7d6a14bcd2869cd585b863d9fc3efc658518a23f7392a"
+  },
+  {
+   "name": "00000F24.lsb",
+   "bytes": 1639049,
+   "sha256": "d5948425f5008a876cf3ab00613d7c2434866c920c6b4bb3cb517b315af8553f"
+  },
+  {
+   "name": "00000F40.lsb",
+   "bytes": 73632,
+   "sha256": "ebddd6734c4c6cf357af5032a027dee80c164ba8068d5bd098005d2f16b5339f"
+  },
+  {
+   "name": "00000F57.lsb",
+   "bytes": 70765,
+   "sha256": "10bcaeb54c350fda89fecd07f641dd4ebedc06aa2bcd388c84a75f74c696242a"
+  },
+  {
+   "name": "00000F6F.lsb",
+   "bytes": 81189,
+   "sha256": "34b8b68333096b3da6032b3eeb38867414469c14fecc1b1587da42b9e88dbab5"
+  },
+  {
+   "name": "00000F87.lsb",
+   "bytes": 124356,
+   "sha256": "a148193e02f0956f24ae504417dc5786bfcd074e8610014266cf283f937866f2"
+  },
+  {
+   "name": "00000F9F.lsb",
+   "bytes": 95306,
+   "sha256": "b84a141a89791a05ff1ae805033deec5c41e1dc0f62bffb9ad20e484f8e91053"
+  },
+  {
+   "name": "00000FB7.lsb",
+   "bytes": 94674,
+   "sha256": "dbaccd7ac7cdd5b56dc3b725515188d62495ff7a038e05da2a7ecd2c35a35a04"
+  },
+  {
+   "name": "00000FCF.lsb",
+   "bytes": 87227,
+   "sha256": "14f5fd44bc709583cd00c77b9e089d9ca5fd3d30334ceb2b81cddf2cb3d5ea75"
+  },
+  {
+   "name": "00001039.lsb",
+   "bytes": 9280,
+   "sha256": "8176d987caa354b03b32bd2dcf96baea5f35077d6e9a10f4c81a06ac874ee5c0"
+  },
+  {
+   "name": "0000104E.lsb",
+   "bytes": 34076,
+   "sha256": "97014f71753eb2ae812ea7dbada784ed2f5f12571c90211dd5feb79bffa2df2b"
+  },
+  {
+   "name": "00001073.lsb",
+   "bytes": 29557,
+   "sha256": "099d41e3a814497339837a330757a149f8d2b35a3c9c559af7aede034d4d5a96"
+  },
+  {
+   "name": "0000107B.lsb",
+   "bytes": 129535,
+   "sha256": "d6af69708225338a9846832808e3e59882310580aefc1a5d13782bc7e9bdd4dd"
+  },
+  {
+   "name": "00001092.lsb",
+   "bytes": 84988,
+   "sha256": "ae4830e0750738c4d6a36ecac67e98a3c1189b890a1a336edb454ff3f8a58506"
+  },
+  {
+   "name": "000010AA.lsb",
+   "bytes": 124874,
+   "sha256": "d253618f3c97c04fbbbf0aebb8a1d325455f0f3bcd5db17cabb794cefbad5ac0"
+  },
+  {
+   "name": "000010C3.lsb",
+   "bytes": 131340,
+   "sha256": "4d7b1d0170de027c9512910f9be7ccda9afad2488dc02dc4067d74ab09ee257b"
+  },
+  {
+   "name": "000010DD.lsb",
+   "bytes": 169779,
+   "sha256": "2133bfc42426ff7bbd8e179b1d0a3db1e28cfdd533ceda3d94e596c3345f5ff7"
+  },
+  {
+   "name": "000010F5.lsb",
+   "bytes": 151217,
+   "sha256": "80d4007324a78f9282cbf78854328e3d230c439e60db52c4ef28cf9a4cde0bda"
+  },
+  {
+   "name": "0000110D.lsb",
+   "bytes": 140088,
+   "sha256": "b17738d9bdc8e9dac280c8a7d7be200cbac2988dd2a4bfe3bdce6739228de17f"
+  },
+  {
+   "name": "00001124.lsb",
+   "bytes": 135255,
+   "sha256": "29bf824d0ec847fe31aeacdd75f4a3a5f715945fc7d023173b018e5290c7f582"
+  },
+  {
+   "name": "0000113D.lsb",
+   "bytes": 65825,
+   "sha256": "003f6c3bb6aa4ba45e99f559e0acb5a2226ca1967cfbbe36cea04f38ea8a1c7f"
+  },
+  {
+   "name": "00001154.lsb",
+   "bytes": 87624,
+   "sha256": "0785391a8c4654156e430338190cd290c2d7277120e7db791cbe187ab573f994"
+  },
+  {
+   "name": "0000116C.lsb",
+   "bytes": 71444,
+   "sha256": "d93c38902f679174ed58c4220fa7f6b4b9d68a6d79cca3236dcbfd42db76e2d0"
+  },
+  {
+   "name": "00001184.lsb",
+   "bytes": 77780,
+   "sha256": "3a225449d2406724655c90a1d5c0e1a92682a3be7f06e47947498bfdee8faae8"
+  },
+  {
+   "name": "0000119C.lsb",
+   "bytes": 144235,
+   "sha256": "c1276006b0431071adeeb0cba31cecaa62417267f53f60b187480eaee55f9ab8"
+  },
+  {
+   "name": "000011B4.lsb",
+   "bytes": 129588,
+   "sha256": "6c9c006efc218c8a0a865ac5b3181487df7a07d00a7d2cc5d98dcc5a2e0fd95b"
+  },
+  {
+   "name": "000011CC.lsb",
+   "bytes": 102176,
+   "sha256": "c988ddad4e1b0f77999570498460ca4d4305e55910e001cbc83e11b84c6a7707"
+  },
+  {
+   "name": "000011E3.lsb",
+   "bytes": 102590,
+   "sha256": "ef72022eac1ef2ebae833e2130dd8715ac3a238ed29e0d5779723b65a1b66d02"
+  },
+  {
+   "name": "000011FA.lsb",
+   "bytes": 20634,
+   "sha256": "0998f00614488b14788b2878d910572916ed58112426fab6a726e8c7384106a1"
+  },
+  {
+   "name": "00001214.lsb",
+   "bytes": 120110,
+   "sha256": "8b8f58d33e8b0f0eaba0f3b3acecfb6acec858e91b3e9d7cd14b5a55d97881e9"
+  },
+  {
+   "name": "0000122E.lsb",
+   "bytes": 55845,
+   "sha256": "38a6e19306fc1b3ed5583415ab6d1c6891e51cfcb7d88e2a6fbdc5aec5e43284"
+  },
+  {
+   "name": "00001247.lsb",
+   "bytes": 68740,
+   "sha256": "15f944416ca6ef0734a38bf89757167d381210e80ccb35549e91aa4ee80f19a3"
+  },
+  {
+   "name": "0000125E.lsb",
+   "bytes": 86127,
+   "sha256": "f4665c4e06435b4e5633aed525cfe84a0ef1eac80bb049b973ba527b9fcff576"
+  },
+  {
+   "name": "0000127A.lsb",
+   "bytes": 83590,
+   "sha256": "ed21b178072d19bbf9664b5cd667ee9e120569745de284b06244da49929b2af6"
+  },
+  {
+   "name": "00001295.lsb",
+   "bytes": 79290,
+   "sha256": "1bcea94ef0a752d1e660241eec640388b830ea736d937bfed43246f2fbeb2bcb"
+  },
+  {
+   "name": "000012AD.lsb",
+   "bytes": 33801,
+   "sha256": "5ef63c8dfe0aef7868ac3ec8d970f6a673455b5a5ce146cf6320c032c0a0dd24"
+  },
+  {
+   "name": "000012C5.lsb",
+   "bytes": 115116,
+   "sha256": "0820c5dfaf2c527ec113f7d850bbded5e6eed3738a94fbf7b10049cf486f0aef"
+  },
+  {
+   "name": "000012DE.lsb",
+   "bytes": 41576,
+   "sha256": "301b2b99e9bebd6f94131e7efc08ffa5a02780ec167c12618c3fe1f26b212930"
+  },
+  {
+   "name": "000012F5.lsb",
+   "bytes": 106386,
+   "sha256": "e826fd06b4709ba211b4ca7423b3aa6d6cc4de9e037237aa71b4cdfae645f0db"
+  },
+  {
+   "name": "0000130D.lsb",
+   "bytes": 83113,
+   "sha256": "4c106634f7729da5c95b6ab0bf423c75cc60d226a7ddb388dd10254041dd7146"
+  },
+  {
+   "name": "00001325.lsb",
+   "bytes": 100675,
+   "sha256": "73bce9f9585af09b1a49fbae40b3d751d7b239a0810470c196377464cb40d7c4"
+  },
+  {
+   "name": "0000133D.lsb",
+   "bytes": 104966,
+   "sha256": "30937f07ef0a9e88ba1f780c76ce7850bf120e0ab24145ea310d2c4e9e3b46f2"
+  },
+  {
+   "name": "00001355.lsb",
+   "bytes": 154777,
+   "sha256": "df1d7dad7d76c21d4a5f2ad8611db856630b8b1aeb069518f3c36e0dad22a511"
+  },
+  {
+   "name": "0000136D.lsb",
+   "bytes": 137881,
+   "sha256": "ed0b3471f7b4476f88cc1aab9ee387ae6e5861fd820fc9c270afe4fbddd2e25f"
+  },
+  {
+   "name": "00001385.lsb",
+   "bytes": 81160,
+   "sha256": "21e07ab35b858bfac0f77370e18e38e83008026b8496461fa1ede919a16e23cc"
+  },
+  {
+   "name": "0000139D.lsb",
+   "bytes": 94858,
+   "sha256": "d12da7588eae1ad5c5747e3b93cc0a29bff09b5a47eb74d21b5cc824328e637d"
+  },
+  {
+   "name": "000013B5.lsb",
+   "bytes": 102643,
+   "sha256": "3080edd4a50cc1d73bd587826c2570a17bd46a4e30e271f5c423c57d9d0cd165"
+  },
+  {
+   "name": "000013CD.lsb",
+   "bytes": 142039,
+   "sha256": "c5dddfda40ad46c41df4c2209a28435cd76f125d0b63bfc803964769087eec61"
+  },
+  {
+   "name": "000013E6.lsb",
+   "bytes": 64148,
+   "sha256": "42040ea184f4a9a0ffa2ccfa4095804ff91fff5db2ed5f4f990449babcfaf2e4"
+  },
+  {
+   "name": "000013FD.lsb",
+   "bytes": 134074,
+   "sha256": "323a0f8b0c2384b1527d80f521062f7820877415748d2a1aff68dac05ebbbc26"
+  },
+  {
+   "name": "00001414.lsb",
+   "bytes": 120649,
+   "sha256": "ccc7d0b19a717032d1da044276b0159c38958dd44e9ea571497c52165df044bb"
+  },
+  {
+   "name": "0000142B.lsb",
+   "bytes": 93523,
+   "sha256": "fd607ee5ef2d9f56bc8b82049e9d38ee9ee41991f70bc3a26c6bc36c6fb25853"
+  },
+  {
+   "name": "00001442.lsb",
+   "bytes": 124055,
+   "sha256": "6fdfa299828695a7288596116a9b9e02ba20b14d42b0c1b9749333e67d641426"
+  },
+  {
+   "name": "00001459.lsb",
+   "bytes": 113990,
+   "sha256": "6e0ccf4661e4ef964d79506e902482c2df8327fc2fdf64f6e50d31dbe684f10f"
+  },
+  {
+   "name": "00001477.lsb",
+   "bytes": 97815,
+   "sha256": "7c038067f368add9f8afc44070035966ba6694d49952bf9ba59e211040c4b155"
+  },
+  {
+   "name": "0000148E.lsb",
+   "bytes": 126521,
+   "sha256": "c42b50e19cbe80f835dcc10c4c9a33dd65d0e26dc0c58a39d5e8ef919039439b"
+  },
+  {
+   "name": "000014A5.lsb",
+   "bytes": 76498,
+   "sha256": "e5dfcf828082009d2a7601a905770dc4343135ea2d2c3e3702ff0c858364efd6"
+  },
+  {
+   "name": "000014BC.lsb",
+   "bytes": 125380,
+   "sha256": "0d04e519951d452127b2a3b7c35ee2a54de90bc24709d2439964a000854381af"
+  },
+  {
+   "name": "000014D7.lsb",
+   "bytes": 202910,
+   "sha256": "5fe3fed5d61994e026e298f25995e6fbefb876382e1fae15e54b51b5a410c96a"
+  },
+  {
+   "name": "000014EE.lsb",
+   "bytes": 238778,
+   "sha256": "99154437187020e3a4a710076e7aaf778e3435623cbbafb5e8fa1ef1ec14f59d"
+  },
+  {
+   "name": "00001505.lsb",
+   "bytes": 191970,
+   "sha256": "e73b62744b6c0cb0deb087e6f6543ba0cc0e4fe82feac61d5996407b09379b3e"
+  },
+  {
+   "name": "0000151C.lsb",
+   "bytes": 198392,
+   "sha256": "c3aab446156d63b7c5f136c6ef40acf6387f7e37530747d6cd816e41165b5dc2"
+  },
+  {
+   "name": "00001533.lsb",
+   "bytes": 137966,
+   "sha256": "44e238ba27aa4406151cd939ab162444f87475c1b4f77bab27cb45c852796f5a"
+  },
+  {
+   "name": "0000154E.lsb",
+   "bytes": 94171,
+   "sha256": "38eb2baf6af3ca68ab7e343b8f16ccec58a8e180e564f816cb0d0ce9ffa947ff"
+  },
+  {
+   "name": "0000156A.lsb",
+   "bytes": 1396214,
+   "sha256": "de02ead2ee4edef359a7641fc721822648e9fbc06a719921442a7d94b0d5606b"
+  },
+  {
+   "name": "000015C2.lsb",
+   "bytes": 42634,
+   "sha256": "c03346e81184556a6cb2c31494dc72e869874485d729630eb9a5779589a4ef5b"
+  },
+  {
+   "name": "000016AE.lsb",
+   "bytes": 36549,
+   "sha256": "6daa31576a5b3c51de7dc1ca5e24b7686a77076f5597f25da81989d8ec9e1a44"
+  },
+  {
+   "name": "00001704.lsb",
+   "bytes": 12761,
+   "sha256": "31d72e14b3aa180c656442d3677992b04959c900f8d037d8808616b6839fbbe6"
+  },
+  {
+   "name": "0000170A.lsb",
+   "bytes": 18907,
+   "sha256": "83785424910224abb1534ecb6c2a93993552e2a2d6db2d6b89a373a2e6ac72fa"
+  },
+  {
+   "name": "00001715.lsb",
+   "bytes": 27802,
+   "sha256": "677335f20a76199a37edb852838685ee76e5bb09465170b10e2d272889f5f6b1"
+  },
+  {
+   "name": "0000171B.lsb",
+   "bytes": 20693,
+   "sha256": "c22f517194575bf1a7fbbd21af7a5c800ab93d25e4f4599415331d8d1f64afed"
+  },
+  {
+   "name": "00001729.lsb",
+   "bytes": 9401,
+   "sha256": "7a6ea3931d037be410da61d2590ed4a935c08c70c554e1dfb24eee96364bc551"
+  },
+  {
+   "name": "0000172F.lsb",
+   "bytes": 18126,
+   "sha256": "6b102611bc966e0112eb6df61ed989f9a5a8e5e0f2087a6d6f9940d7a9936164"
+  },
+  {
+   "name": "00001735.lsb",
+   "bytes": 8881,
+   "sha256": "f7b89b9c8a60efbc327fd49e00700d03384dfe48febb87c05a896eed138c149d"
+  },
+  {
+   "name": "00001741.lsb",
+   "bytes": 17319,
+   "sha256": "55f44ec8da85b3e3a3149876e23402653f1396fd4b243e342ae75bd87f3c68e9"
+  },
+  {
+   "name": "00001755.lsb",
+   "bytes": 22134,
+   "sha256": "941e6f985377776075f28b2f4ddb8e0a1b412feb50c9901e071b505b2b3a0bc8"
+  },
+  {
+   "name": "0000176E.lsb",
+   "bytes": 18726,
+   "sha256": "e8a6a033130645e1e49e82da807ae7765f79d9ba733324c49898cb3dcd6ffbe5"
+  },
+  {
+   "name": "00001792.lsb",
+   "bytes": 19270,
+   "sha256": "8ff2a9d14fd86c4033f53644e7ec1cf4bbc7e5e944f566009c44d796a7f6b53c"
+  },
+  {
+   "name": "000017A5.lsb",
+   "bytes": 41115,
+   "sha256": "cfdfbf4c569d42a91ffc4159b61f0ee9bfd672994ad36fd1359ba4e24b994932"
+  },
+  {
+   "name": "000017B6.lsb",
+   "bytes": 17788,
+   "sha256": "0bb9e62e7d4cfa60e8ea189fe57c8445c0246c36e1a284105d6235e59c9bbb96"
+  },
+  {
+   "name": "000017CB.lsb",
+   "bytes": 8340,
+   "sha256": "1a9284a0e82f846d9920c5d29aa3bf8288a642b29451cbaa635ed24e04a4b035"
+  },
+  {
+   "name": "000017D3.lsb",
+   "bytes": 7321,
+   "sha256": "2869a183138a72fcb6f94fd49a0f5f4c5cb7ebf9ac6efcbf0e49ecced8f7914f"
+  },
+  {
+   "name": "000017E2.lsb",
+   "bytes": 7244,
+   "sha256": "b72b19b4568ddb662e3fab1fbd98b489592741b42dc666cfd60ab9bf5485e68e"
+  },
+  {
+   "name": "000017EC.lsb",
+   "bytes": 17704,
+   "sha256": "45ad90768dd7c608f93423f4708854c7359f3bf738b0f687410faff8c9802101"
+  },
+  {
+   "name": "000017FA.lsb",
+   "bytes": 12642,
+   "sha256": "a71b9207f0857021af5c9d901131b023419fb38f6ef5dc52291c4c2ba630339e"
+  },
+  {
+   "name": "00001800.lsb",
+   "bytes": 10203,
+   "sha256": "09b667438eb0dc22c52e6877d19b0e1d6504dcef3f2978caad7d00364c84bb90"
+  },
+  {
+   "name": "00001807.lsb",
+   "bytes": 25677,
+   "sha256": "c1a7c966b4bd44e405bbd6c3096a1aac1d2e4618fae7b0d6316ed306ce1d01b9"
+  },
+  {
+   "name": "0000180D.lsb",
+   "bytes": 16237,
+   "sha256": "d5579fcb9b2c9190a86f5d022e3519376ffe874b8bb65291aae0012ce32c68dc"
+  },
+  {
+   "name": "00001818.lsb",
+   "bytes": 15353,
+   "sha256": "3f4aeba4dba3e5e95c15b6a3a77745b63eb19ec4d161e97b4ba344b80bf45c3e"
+  },
+  {
+   "name": "0000181F.lsb",
+   "bytes": 25176,
+   "sha256": "07ebeb40d370188ce1031a21683cae6454c3fd411f5dcb65f8d41d4074a4674c"
+  },
+  {
+   "name": "0000182A.lsb",
+   "bytes": 12560,
+   "sha256": "5d15e012e3d5e2ae20f2d5943c0acd0a823e3af6a18cc65e63af10a51b26fbe5"
+  },
+  {
+   "name": "00001830.lsb",
+   "bytes": 19198,
+   "sha256": "9968ff2d1519414e1d1898bb4df7e2866f0b5aded5bd235b6cb9896f00556a67"
+  },
+  {
+   "name": "00001835.lsb",
+   "bytes": 20888,
+   "sha256": "067f5bb95a781d39ad0dca912365e4534841e7a2dd8c38ca9483f8f02919b72c"
+  },
+  {
+   "name": "00001844.lsb",
+   "bytes": 14762,
+   "sha256": "587f2b98d263f5d28d726cc11da85baa4b861a21faa9f04b5613d147f0506e2b"
+  },
+  {
+   "name": "00001849.lsb",
+   "bytes": 26488,
+   "sha256": "7e158393213433df47033078bea74294296fa4c34be5e4c166a30285a6458d8e"
+  },
+  {
+   "name": "00001854.lsb",
+   "bytes": 7431,
+   "sha256": "9ddf5e05d94936542056291c47d76508c2733f1110a346bc83094040279144df"
+  },
+  {
+   "name": "0000185D.lsb",
+   "bytes": 9110,
+   "sha256": "0d3a9b99a61cf4cd7bff1ae3dcc6739e752a9dd7d646c18cddbcd7db71de2990"
+  },
+  {
+   "name": "00001867.lsb",
+   "bytes": 14264,
+   "sha256": "6f75fc5c1de61b24ce77deec59e6193f7f5e60b4bf164eb204b3450656769a2a"
+  },
+  {
+   "name": "0000189A.lsb",
+   "bytes": 337065,
+   "sha256": "3f61404dab469cd7730eb76f1ff96d64f8363b83540b9b5061d278ee0629af20"
+  },
+  {
+   "name": "0000191C.lsb",
+   "bytes": 85977,
+   "sha256": "956a40567edc50babb07ca35dec639e33c3224a367e6466c896f59d00e4fb912"
+  },
+  {
+   "name": "00001973.lsb",
+   "bytes": 12291,
+   "sha256": "499ba3e569b734a5ffb846d0ef1b3be215c4769ec4d09b2c1d00cd5c58a8ae70"
+  },
+  {
+   "name": "00001984.lsb",
+   "bytes": 12112,
+   "sha256": "87765dc961d73dab470e36322d7bf4d3a86126c7afbdbb77001e0a0a299bcb95"
+  },
+  {
+   "name": "0000198D.lsb",
+   "bytes": 19529,
+   "sha256": "fde3368102ff7af62a64c07e658fb3f72be2f9e2588d50918dacd9d47d5985c7"
+  },
+  {
+   "name": "000019C5.lsb",
+   "bytes": 15229,
+   "sha256": "0169a3de094da16d8d5bc55b8098255f97d50b0d63d1e80879ffaaf16a9739c9"
+  },
+  {
+   "name": "000019DD.lsb",
+   "bytes": 86010,
+   "sha256": "34597d353e818a117bb54a8f5a3926b6e3c8f73291d01a5fda62683c5577be63"
+  },
+  {
+   "name": "000019E9.lsb",
+   "bytes": 36986,
+   "sha256": "03b73b1382db4f49fb842ff909d36eb50da240c077ec677c0bf68929408c2c75"
+  },
+  {
+   "name": "00001A4E.lsb",
+   "bytes": 33946,
+   "sha256": "573654885c0c95e0d9bd2d8ff5c92728f903257bb863393db1d012bf3e8473a8"
+  },
+  {
+   "name": "00001A52.lsb",
+   "bytes": 17366,
+   "sha256": "24160858094b334d7f5b210cf1d22ee1c777b4800bfb7703d8384bcb68f0eddb"
+  },
+  {
+   "name": "00001A5C.lsb",
+   "bytes": 31510,
+   "sha256": "f8409436cd02c7839c3771c9f58e34c2fe0137695fcd95d134d7201937a8dcdb"
+  },
+  {
+   "name": "00001A65.lsb",
+   "bytes": 39780,
+   "sha256": "a69247e7038c0b8ab99657de99b5dd747638bdc0aa8a07d13b9f1fb1ffa6d243"
+  },
+  {
+   "name": "00001A6B.lsb",
+   "bytes": 64615,
+   "sha256": "5ceb235815b74aaeb6a15e809b71ac2c7599c2aabde9b6eee2bca45c93e89f34"
+  },
+  {
+   "name": "00001A74.lsb",
+   "bytes": 19551,
+   "sha256": "09c47d45081671c08aba2cb04050a548a55d65718d10c8ea4f4ecb99f99e7366"
+  },
+  {
+   "name": "00001A7F.lsb",
+   "bytes": 28156,
+   "sha256": "20654132a4c5c8ef26083ffa1c334a4f05bb125a6330c263b61f587e62f98a21"
+  },
+  {
+   "name": "00001A85.lsb",
+   "bytes": 11617,
+   "sha256": "45f1e46f2d2754c19791d4d8d936b2200ab8822b947203bd330c9361cef49a4e"
+  },
+  {
+   "name": "00001A8C.lsb",
+   "bytes": 34790,
+   "sha256": "c507c703c952df667e8b7db1a1898d831f84259eeee98a8f76b3dcbd4544cc9d"
+  },
+  {
+   "name": "00001A97.lsb",
+   "bytes": 18920,
+   "sha256": "38670fb9d394e2bbac9c81ca27a8a2db978de4e542a2a33c571e958e60ed645e"
+  },
+  {
+   "name": "00001AA5.lsb",
+   "bytes": 17301,
+   "sha256": "eab4eb094bce41a2640635358278279406469912832d2bc4216b23b03a5b7946"
+  },
+  {
+   "name": "00001AAE.lsb",
+   "bytes": 15988,
+   "sha256": "de0ce7141afa0f370bcf8303f3b7200497086f1da63d61d8f8f17c7c4a752831"
+  },
+  {
+   "name": "00001AB5.lsb",
+   "bytes": 9590,
+   "sha256": "44449835c5be0a2a96bf3d48e689155bd0f905d10d11996513b805d94c2a3d71"
+  },
+  {
+   "name": "00001AC1.lsb",
+   "bytes": 41357,
+   "sha256": "172f6276e0cf5a30b8738499d3b2f10f390f934e255252a4935d5f4522f4c088"
+  },
+  {
+   "name": "00001AC7.lsb",
+   "bytes": 16126,
+   "sha256": "ef8565c3029465f3c92c79b254b5109eb8e49fcbcb99fb310d93e3730239eff2"
+  },
+  {
+   "name": "00001AD8.lsb",
+   "bytes": 20750,
+   "sha256": "1a893dee90a1304f75ca2b61d5e35da844a77edc3afaa4fa9661e92102d824b4"
+  },
+  {
+   "name": "00001AE8.lsb",
+   "bytes": 20754,
+   "sha256": "03d52ea7fed1f9fac53178c0e494c4e5361867fc0784e41ca267b6a6c5ceeb8b"
+  },
+  {
+   "name": "00001AF3.lsb",
+   "bytes": 18138,
+   "sha256": "ec33aa01655771af30b0622150e7c5f6e98f1ec7b0f7f7d7933ce5b174763369"
+  },
+  {
+   "name": "00001AFE.lsb",
+   "bytes": 14766,
+   "sha256": "c573a25fdc9aed6e582aabedc679687fa57d130dbf83be415402bb94fc21647f"
+  },
+  {
+   "name": "00001B3B.lsb",
+   "bytes": 17903,
+   "sha256": "57cbdfbb395e99dd46d5b0a0a0829eda18fa9c65c8bcdaeda6729cf2f92b1f4d"
+  },
+  {
+   "name": "00001B47.lsb",
+   "bytes": 19991,
+   "sha256": "ae0dae93264c7907df89529078775c8953e06d4dc9f44137a97823a3218c9d7b"
+  },
+  {
+   "name": "00001B5D.lsb",
+   "bytes": 7162,
+   "sha256": "b1e411fc6463d0460fe47c50a08732a9f75452c4034f5700c4d3ee946c63c3c5"
+  },
+  {
+   "name": "00001B70.lsb",
+   "bytes": 110611,
+   "sha256": "51d6d612bc5229845207a958848c17160044bd10d0fd747e0ded0d9e040fb1a3"
+  },
+  {
+   "name": "00001B76.lsb",
+   "bytes": 43556,
+   "sha256": "0f14ac18cb97b48d8acecd45fcb75e57e7889d1a70200e8622df2fc306d006a5"
+  },
+  {
+   "name": "00001B81.lsb",
+   "bytes": 21566,
+   "sha256": "14308090ec157104dd55bd6370a63fa8c5cc7b85cf397140968faa82021522de"
+  },
+  {
+   "name": "00001B8E.lsb",
+   "bytes": 16539,
+   "sha256": "fecd5226830448beb4bc0c20afab14e34504505646576da85f6855eead237eb0"
+  },
+  {
+   "name": "00001B98.lsb",
+   "bytes": 11850,
+   "sha256": "06146d8bebe2b23f8902ff9b548d412dee9cb595c747105d3c0c004cdaf70364"
+  },
+  {
+   "name": "00001BA2.lsb",
+   "bytes": 5962,
+   "sha256": "543106893c5b6e7ce16b62452510c6829fe2c753fa68b96bbd273adc15eec37b"
+  },
+  {
+   "name": "00001BA8.lsb",
+   "bytes": 9792,
+   "sha256": "d3d3b6cec9e6e26e50b120d64d648ef89fb0985a89888a4a70964e3882ea453a"
+  },
+  {
+   "name": "00001BAE.lsb",
+   "bytes": 11265,
+   "sha256": "ff178797935c24eeb230b7d8b0dcb3b75b30694fd91fbe0fc5d14830ab1c0bf3"
+  },
+  {
+   "name": "00001BB4.lsb",
+   "bytes": 21794,
+   "sha256": "8452af38e2d3dc1aa7f422c2f318ce4b806fb8793b24292f725cbcfe35e4aa32"
+  },
+  {
+   "name": "00001BBA.lsb",
+   "bytes": 19600,
+   "sha256": "6430681658b6ecc0c97d39d5fa72d9db075888be6a1c47dedab665df9915a1f9"
+  },
+  {
+   "name": "00001BC4.lsb",
+   "bytes": 21033,
+   "sha256": "2d82d8543ddfeeffc1aeb8bd983f24200e1fe8c07f9b436d2f6a2f846bd08b83"
+  },
+  {
+   "name": "00001BCE.lsb",
+   "bytes": 36670,
+   "sha256": "3133eeb6bfd48cffae6f92742dc0d0958a85082ee48609a873148e6a81f27f3c"
+  },
+  {
+   "name": "00001BD4.lsb",
+   "bytes": 5912,
+   "sha256": "17529e5be6a3e904361e3e6d26c2e55ce690328f92f3b3f9a8f6c9f4597b91a9"
+  },
+  {
+   "name": "00001BDA.lsb",
+   "bytes": 12249,
+   "sha256": "99c8dbecd1d47cac3f36f2e26f69fd88419ef78e11dfc9ae07e4856084a4a8f9"
+  },
+  {
+   "name": "00001BE8.lsb",
+   "bytes": 15543,
+   "sha256": "bfa62855ecc02592c58cd6fd20600a28f2405fc585e032cd1a46844f0d7f56b0"
+  },
+  {
+   "name": "00001BEE.lsb",
+   "bytes": 17389,
+   "sha256": "3a6ef6ebc0915eaf91f8beba5acf1bfe7233f39cc87335a040c807417896a447"
+  },
+  {
+   "name": "00001BF7.lsb",
+   "bytes": 22032,
+   "sha256": "b2c20815fa7b53fffababef0acb86d3f8295e2096ae44ff2a4d0b44e91a00803"
+  },
+  {
+   "name": "00001C02.lsb",
+   "bytes": 21958,
+   "sha256": "f65c92f5da58a514f5a36280d91cd53e464159a1bc6e4c8fd5a3daeea1477567"
+  },
+  {
+   "name": "00001C08.lsb",
+   "bytes": 12424,
+   "sha256": "30ea36aeb99aa1d6c5abe29f006c0449809b3c38c1ed8b566e854fea28911fa8"
+  },
+  {
+   "name": "00001C12.lsb",
+   "bytes": 12908,
+   "sha256": "1c8f84c71be78139e9dd7d06d419f96176ea6d36ff0466d77e6c5b82dbe93b26"
+  },
+  {
+   "name": "00001C1D.lsb",
+   "bytes": 18114,
+   "sha256": "6204b89b95b6bf903329fcfbe8a92b24b2fcf60e72de4f77c5c217641244385d"
+  },
+  {
+   "name": "00001C23.lsb",
+   "bytes": 22498,
+   "sha256": "690bb10da588ee34d77bf1827e4d7ccc7a9b7c1e39d8783007ac6563012bcbb9"
+  },
+  {
+   "name": "00001C29.lsb",
+   "bytes": 13580,
+   "sha256": "0af75677b04e3741f0d9cfcf79ec1102b53edd2937fbeff1b4886bcbad47d763"
+  },
+  {
+   "name": "00001C34.lsb",
+   "bytes": 14122,
+   "sha256": "c5d17030d9c8514f6e9361c67952c16287c8ca1913f8bed2a7fa46f19b1a0787"
+  },
+  {
+   "name": "00001C43.lsb",
+   "bytes": 13203,
+   "sha256": "aeb066a97e9511d78b9b752fbfa8c60ffa2de5c71cc973bc193e2e4fd22b0fae"
+  },
+  {
+   "name": "00001C4D.lsb",
+   "bytes": 27204,
+   "sha256": "075ac96708280d616efbe21f1a319ab2fce9228e08dde25c812a8e9cd4a8365f"
+  },
+  {
+   "name": "00001C55.lsb",
+   "bytes": 8568,
+   "sha256": "e1c60b0e928aabcf0ed88d1e95af576bbc3304bad2e7da4f2d5bde1c4d6d88ac"
+  },
+  {
+   "name": "00001C5D.lsb",
+   "bytes": 98552,
+   "sha256": "454f4705b5304434d3a029fece875259f06573bc1fe342d5ad2f6277ab121472"
+  },
+  {
+   "name": "00001C68.lsb",
+   "bytes": 21110,
+   "sha256": "a2e265f28445a3dc8597c81c1de2529eeceefb3b4fc7a8d217c608d59709be9b"
+  },
+  {
+   "name": "00001C7B.lsb",
+   "bytes": 11348,
+   "sha256": "e8291b0e2ddea35739fedf43527dcbfd7a37db4c4d568b63abbd5c508a237aab"
+  },
+  {
+   "name": "00001C8C.lsb",
+   "bytes": 35466,
+   "sha256": "ad739855ff3eaecc020d9e313309f60576b4d60f6394c5eb32f039c6f8b3aed7"
+  },
+  {
+   "name": "00001CA0.lsb",
+   "bytes": 291246,
+   "sha256": "b38b1de221c2c0c4b08cad8f7f8104f11129243663b950fb035f4fad8df51591"
+  },
+  {
+   "name": "00001D0E.lsb",
+   "bytes": 38829,
+   "sha256": "15b7f076d16139f46ae05bb2bcd598726feeb4448547a2b7d5e54e714a707465"
+  },
+  {
+   "name": "00001D17.lsb",
+   "bytes": 21440,
+   "sha256": "1b4f488f9d0492566f1a528a4bd3a3ac1a7ccc6d5b781e7de32f497c8a4cff62"
+  },
+  {
+   "name": "00001D1E.lsb",
+   "bytes": 12805,
+   "sha256": "8e07eae1bc407d3d4526f2465343d461b8920fd6e15569d9ded465558bb4cbd5"
+  },
+  {
+   "name": "00001D2A.lsb",
+   "bytes": 9482,
+   "sha256": "e9310e50a5d4166a1cfb26158621c8b2096e6886586e8981641c558fcb6c0349"
+  },
+  {
+   "name": "00001D34.lsb",
+   "bytes": 4559,
+   "sha256": "f1a050cc125a5fc56afc1a255d2a1704378bac77dac8000badd181151630faa5"
+  },
+  {
+   "name": "00001D3B.lsb",
+   "bytes": 13898,
+   "sha256": "02eaa43287293faf09d7d073a18d5d4eb60b542f548c4a589c4bd5b948cab7c1"
+  },
+  {
+   "name": "00001D40.lsb",
+   "bytes": 22131,
+   "sha256": "058e9b22aa680bebca67bc59b0ed1fc21710050a4f22e462ea7743901565c593"
+  },
+  {
+   "name": "00001D5F.lsb",
+   "bytes": 22901,
+   "sha256": "a364b4f35d2bf448b0958cf435971d207f97bc072fb1652efcb6c55a4a7df861"
+  },
+  {
+   "name": "00001D6F.lsb",
+   "bytes": 40388,
+   "sha256": "646d9505e78978e264bfcd768b8b04d6c35a547647aa6b15a5f31e8f67b3e374"
+  },
+  {
+   "name": "00001E03.lsb",
+   "bytes": 18563,
+   "sha256": "1135aaf60c2b2bc8c47e6019b7930c2b00d9ac0d9deb881d079c24a938d5e4d3"
+  },
+  {
+   "name": "00001E0F.lsb",
+   "bytes": 23547,
+   "sha256": "39ebd7ee199b106a34e7d35a7ef5c4a4c77294abb8d24482e36617b027a693b8"
+  },
+  {
+   "name": "00001E1B.lsb",
+   "bytes": 23419,
+   "sha256": "2df049694c9670878d91e3df3fce5b762981cd312e7bde69989f3fd6d1f8ec3e"
+  },
+  {
+   "name": "00001E29.lsb",
+   "bytes": 85431,
+   "sha256": "20091d1c48a8676418c1e78a2815f2cd0c788ca65e5619f8e0bd628598c4f482"
+  },
+  {
+   "name": "00001E41.lsb",
+   "bytes": 19260,
+   "sha256": "9d3439cee8c92689125c5b775ae9a1825f94928b0e663fc073647c45793a60ac"
+  },
+  {
+   "name": "00001E47.lsb",
+   "bytes": 13177,
+   "sha256": "d0d4405ef8500db3250d3c699346d0edd72888eb50eb872f80a2ea7da4213574"
+  },
+  {
+   "name": "00001EA4.lsb",
+   "bytes": 25588,
+   "sha256": "24a34258a185d93597e7eb2bddba2b17899cafba4d55d48081feed28cd10da20"
+  },
+  {
+   "name": "00001EB4.lsb",
+   "bytes": 21587,
+   "sha256": "e95039df7b0677ad0b797434adca096eac51be5bb0b2878d4ec96836448b835f"
+  },
+  {
+   "name": "00001EC0.lsb",
+   "bytes": 14334,
+   "sha256": "c79a295c548f9426a8b145c525f49f0e3aa132237e9f7b36543b66ff823af1c4"
+  },
+  {
+   "name": "00001EFF.lsb",
+   "bytes": 76670,
+   "sha256": "60a7175d4a66a811f59a593906fa35c7d4d3824f33a1fc3f3f6473eb89389d47"
+  },
+  {
+   "name": "00001FE9.lsb",
+   "bytes": 19828,
+   "sha256": "a7642f73d525ae7df433f3ec08491eb342c68e130207d3ee56fb367227b012d2"
+  },
+  {
+   "name": "00001FEF.lsb",
+   "bytes": 14227,
+   "sha256": "4ce7bd917a383321705337cd368aa3e6c36530a1435de57c89d5ed8822018db8"
+  },
+  {
+   "name": "00001FF5.lsb",
+   "bytes": 18723,
+   "sha256": "5970dcbbf835d82dda97a3a4bd1d4000a53a09259cc1092413893750a2aa1f0d"
+  },
+  {
+   "name": "00001FFB.lsb",
+   "bytes": 6645,
+   "sha256": "0f537859ee7295d74711768f2ea48b40e14db6e033c33455bcab99a1c637c7e3"
+  },
+  {
+   "name": "00002001.lsb",
+   "bytes": 33445,
+   "sha256": "cc06c412a4849fe7ddee9056ce07ab8fe109803d358aba50e6241f2438923469"
+  },
+  {
+   "name": "00002007.lsb",
+   "bytes": 27872,
+   "sha256": "cbe3440bb2f9e43bfeddd253411c71870f460f484c522639bc4ea02b9055fa3c"
+  },
+  {
+   "name": "0000200D.lsb",
+   "bytes": 9816,
+   "sha256": "1830483ebfaea64c9181df67bfa056fce0c62ac35659a51b25a4c82c50ad9e2a"
+  },
+  {
+   "name": "00002013.lsb",
+   "bytes": 12264,
+   "sha256": "7c914f708ce625d54e3a5ef45117b8e1d7262985c56a32c45bf37481203bf667"
+  },
+  {
+   "name": "00002019.lsb",
+   "bytes": 9911,
+   "sha256": "0b9decf7c36677c6f0b73aed7a0d39f47e63baf0f942e50535413886ac42fc3d"
+  },
+  {
+   "name": "0000201F.lsb",
+   "bytes": 15206,
+   "sha256": "acd05901a555a149ebf592cefb22b55d970321491f9f22f820a95e31291d666b"
+  },
+  {
+   "name": "00002026.lsb",
+   "bytes": 28327,
+   "sha256": "7743a836d425be14d3a3d2d115505a8d760157d54d061a8cbfc8cc5a30999e76"
+  },
+  {
+   "name": "0000202C.lsb",
+   "bytes": 22119,
+   "sha256": "01a6f6b6e7e80f3053b0d815abb3c895958101508ee286ec9bca70b6fcfc3856"
+  },
+  {
+   "name": "00002057.lsb",
+   "bytes": 22553,
+   "sha256": "a27c39a3282ac10275ab822af7ce1ccdd67ab95b910913d9a070a09dd5590149"
+  },
+  {
+   "name": "0000205F.lsb",
+   "bytes": 18411,
+   "sha256": "21d8e697d284875a134c1d4382d07de2ec63bc3be3f71aa7bd3ba1ab88ccf905"
+  },
+  {
+   "name": "00002066.lsb",
+   "bytes": 10494,
+   "sha256": "3f774d5208c9fea0dca3b0a8e547c238d11f1be25a71e2239c196e5b72dceb31"
+  },
+  {
+   "name": "0000206C.lsb",
+   "bytes": 10127,
+   "sha256": "42eaaaf640f38670e57960c3275b37ec369c2db395bedc8e2f80ecef444d77e8"
+  },
+  {
+   "name": "00002072.lsb",
+   "bytes": 19343,
+   "sha256": "28f814de06866bbcf76e85462053f644e6dc15f5643ca930b24f7fc9fed67f10"
+  },
+  {
+   "name": "00002078.lsb",
+   "bytes": 14721,
+   "sha256": "198058c737ee5f060919a2281baca0ff0e8342ad6dd1fd23bf968e4aee55ffd1"
+  },
+  {
+   "name": "0000207E.lsb",
+   "bytes": 17368,
+   "sha256": "027e8fe6f5b6f833683ba3abe39c3683b77c7cd69da362427421f45c67998fd9"
+  },
+  {
+   "name": "00002084.lsb",
+   "bytes": 25887,
+   "sha256": "e52a3e1f2e12f5eff462b0cea125a488d52fa5f6a33d739ba438b72e9edbb8e0"
+  },
+  {
+   "name": "0000208A.lsb",
+   "bytes": 9792,
+   "sha256": "32469041009ec2fce0ba33c8faf2527b518a690f1f21618d4407a27a50edfdfb"
+  },
+  {
+   "name": "00002090.lsb",
+   "bytes": 27279,
+   "sha256": "79a487b4ad0366f47824ece07c581b3c029e14cfef1ea7c8fb8cd791628c2572"
+  },
+  {
+   "name": "00002096.lsb",
+   "bytes": 13984,
+   "sha256": "5e087eded86ade1231f266675f81bf1bce3b28e36b111e5d462f50e5970434b5"
+  },
+  {
+   "name": "0000209C.lsb",
+   "bytes": 20658,
+   "sha256": "0c4163380de7a1bd2c1bb2ed738ff855a640375762291572474c7370b625004a"
+  },
+  {
+   "name": "000020A2.lsb",
+   "bytes": 16046,
+   "sha256": "336c86ffefa58fbc613b6a33bc46cab54585cebbc0321719f61f48b14bbff7ad"
+  },
+  {
+   "name": "000020A8.lsb",
+   "bytes": 24854,
+   "sha256": "f09e97deca503f9c93d5d93f4e7465421da91f6a38fe959b686addbdb7efb18f"
+  },
+  {
+   "name": "000020AE.lsb",
+   "bytes": 22258,
+   "sha256": "76d46890e02fcd8bcb1f0155216e40846dc78e9acc11d365d0d11935d9fa9639"
+  },
+  {
+   "name": "000020B4.lsb",
+   "bytes": 24141,
+   "sha256": "59ec578cc86e73cb6697aa1839e6371a9ea3d64a088ff9c930942bf588917155"
+  },
+  {
+   "name": "000020BB.lsb",
+   "bytes": 19750,
+   "sha256": "a49899b9a35459adbeec253bde4c4d04e69d0cb0ef181a76a6ad669af1778a1e"
+  },
+  {
+   "name": "000020C0.lsb",
+   "bytes": 14246,
+   "sha256": "776545d40a3c9c82a8db22310d1d96a4da391900f8ef785fdcd974f27441fc33"
+  },
+  {
+   "name": "000020C6.lsb",
+   "bytes": 11831,
+   "sha256": "e6ebacd2c277551e6e63ae2fe3c74cdfa4e2e63f66e00b2d72abe062983b0a38"
+  },
+  {
+   "name": "000020CC.lsb",
+   "bytes": 12767,
+   "sha256": "a19031a3c59bae4392aa7a3eb7830d47572ae7a9cf0336bb88e995e3dd708d41"
+  },
+  {
+   "name": "000020D2.lsb",
+   "bytes": 8093,
+   "sha256": "a5b01cf8aff3b78e16daa093b7eae5c82f6d36f50b44fff56891f1031143d5d4"
+  },
+  {
+   "name": "000020D8.lsb",
+   "bytes": 20314,
+   "sha256": "fd079b823e43c125eba4be87a70aee689e1bdebbb3b4afe7a74a48d8ccfa4852"
+  },
+  {
+   "name": "000020DE.lsb",
+   "bytes": 24937,
+   "sha256": "6aa2a17833a86ba5e5e1545f3b47127cc9eaf65a0cd02d75c9f8c962d711b453"
+  },
+  {
+   "name": "000020E4.lsb",
+   "bytes": 19928,
+   "sha256": "ae5382d12e7cdfc72b68c9a696183851e76ffa8072436e0b67c98150696bc0e3"
+  },
+  {
+   "name": "000020EA.lsb",
+   "bytes": 10602,
+   "sha256": "8154015cbc09a8b50b9755ac9c2cbbeabf7473a59a4f759afad12c27ca1e2fb7"
+  },
+  {
+   "name": "000020F0.lsb",
+   "bytes": 13688,
+   "sha256": "b4f0bbaca9e4d21d65f65303a482380f1da4fbbf8b4034e06865bf8d602b9771"
+  },
+  {
+   "name": "000020F6.lsb",
+   "bytes": 9735,
+   "sha256": "17bb4233ced22f5857a3c64d3b587ef9dbb6096accdc5bfec76f3c974324046c"
+  },
+  {
+   "name": "000020FC.lsb",
+   "bytes": 20147,
+   "sha256": "c8ee3441af20fa7318e0aba46cbeecab086e65a2e69e3e9053cbfd2f36e85652"
+  },
+  {
+   "name": "00002102.lsb",
+   "bytes": 12868,
+   "sha256": "d8dac19512f26c7993b61113bb587ed79d23591e4ad4bb92355de27e6e4e45d5"
+  },
+  {
+   "name": "00002108.lsb",
+   "bytes": 22716,
+   "sha256": "afc24f348a3ab91a91f3b4a0494bf6c7b52f443263881966c7447f164c69aa39"
+  },
+  {
+   "name": "0000210E.lsb",
+   "bytes": 24230,
+   "sha256": "171a266f9268b5944795112f44610585466c54d1b2483371ead4e1f871d0a908"
+  },
+  {
+   "name": "00002114.lsb",
+   "bytes": 12614,
+   "sha256": "810c0e6351b8242d66b331336fd6cb0fff6c29a1575c6fa2b47604920db0f0b8"
+  },
+  {
+   "name": "0000211A.lsb",
+   "bytes": 6328,
+   "sha256": "a06c9a901eaaf7426203a16508bc429190dada4c0b5fd9d240886cd278f9e075"
+  },
+  {
+   "name": "00002120.lsb",
+   "bytes": 7443,
+   "sha256": "d37a9ca14e8540c20b8565eafa1831ac889c4047ed5edb518c1c71c97645f45e"
+  },
+  {
+   "name": "00002127.lsb",
+   "bytes": 12034,
+   "sha256": "2a4d0179324fbf6b9c46930963466c371a4281a7dcc053b6683dfca7dc2216c5"
+  },
+  {
+   "name": "0000212D.lsb",
+   "bytes": 29798,
+   "sha256": "f0b98ceab7ffa1a612c062fe6f03d32585aa59bf337d64fcb028b793b59c2ed6"
+  },
+  {
+   "name": "00002137.lsb",
+   "bytes": 23519,
+   "sha256": "c56bba12a5c727e84b6e13624ad8f919757acbfab0e891e078f1c19a71692e26"
+  },
+  {
+   "name": "0000213D.lsb",
+   "bytes": 22040,
+   "sha256": "055de89476440de91dfb8abe2f30e9bdef95be7f14f2925a50dd8c36ba079dcf"
+  },
+  {
+   "name": "00002143.lsb",
+   "bytes": 42356,
+   "sha256": "55434487c88908f1d8f6681aa13abda86a61d428982aba100870cc131a72cdff"
+  },
+  {
+   "name": "0000214F.lsb",
+   "bytes": 21640,
+   "sha256": "3ce2ea09f9635b2e97ac84798d485c08062e5bce5948cee721ecce8c39d06b18"
+  },
+  {
+   "name": "00002158.lsb",
+   "bytes": 17495,
+   "sha256": "3cc531bf3065528b26813131a3d9fd90303a921626dfe8ad6676d44510e5ae1e"
+  },
+  {
+   "name": "0000215E.lsb",
+   "bytes": 25297,
+   "sha256": "86ed88f3652cb2795ae0ff956adb86dc82f0097e997746fb1318130b603b5d75"
+  },
+  {
+   "name": "00002164.lsb",
+   "bytes": 28445,
+   "sha256": "81c7b181064055efaf27156e0823e3a11609dfeb6b43db7394d6b2412f3fc247"
+  },
+  {
+   "name": "0000216E.lsb",
+   "bytes": 19985,
+   "sha256": "f2e8a77bf24bad3d5dc2063d5b067b21f761b32b48f13f7414beff69e2e850e1"
+  },
+  {
+   "name": "00002174.lsb",
+   "bytes": 18965,
+   "sha256": "bfe98b458548f3e36f61e6b5747d8a3b8920095c3363c16a379353a7aecab680"
+  },
+  {
+   "name": "0000217A.lsb",
+   "bytes": 27631,
+   "sha256": "e55f2344da57a4b6b3ae7eed414a5656a0cacd145cb37f8603bb41f1920ee5d8"
+  },
+  {
+   "name": "00002181.lsb",
+   "bytes": 25410,
+   "sha256": "5659d90c3f819f28837f257437c98bc59ffe0a0f2269e5b3b95abc310466ad78"
+  },
+  {
+   "name": "00002187.lsb",
+   "bytes": 16653,
+   "sha256": "ab34fe6229661cb771d90643be820b2ead88458c7dae4d080563a9aa7ce06d5c"
+  },
+  {
+   "name": "0000218D.lsb",
+   "bytes": 16844,
+   "sha256": "03dae995ceb568e94b33b6f4d4b89636c6d85295243a244620578e549bb4dc05"
+  },
+  {
+   "name": "00002193.lsb",
+   "bytes": 23095,
+   "sha256": "f28b92800de03a5626f501e444b18a37703792dcef995f070f89ddc958d24779"
+  },
+  {
+   "name": "00002199.lsb",
+   "bytes": 25146,
+   "sha256": "3551363278bbde49396a1687cfa5c2d8c3d3b22987501f238ff30bad028ca542"
+  },
+  {
+   "name": "0000219F.lsb",
+   "bytes": 23563,
+   "sha256": "861820519e7bfefaee1e15cf0ea7e4a8f305ef1fd3c50e4b366950fc9dd6ce34"
+  },
+  {
+   "name": "000021A5.lsb",
+   "bytes": 35674,
+   "sha256": "791596cd982700c5e8691be75c6ebb2665b18525d45e12ba453eb259bb20e455"
+  },
+  {
+   "name": "000021AB.lsb",
+   "bytes": 17735,
+   "sha256": "5d00d18fd642f9d830e677ffb1c06e0d6d0f37a5e406ba8597ba1e0ca8f08e16"
+  },
+  {
+   "name": "000021B1.lsb",
+   "bytes": 18104,
+   "sha256": "0eef9a37faa0d023a136b1d8492813d02bdd54dfb86e0442c18d2862d3adf338"
+  },
+  {
+   "name": "000021B7.lsb",
+   "bytes": 23254,
+   "sha256": "8fce17f1d552b6d10b37d75da19b35a874e2ac3dd7fcc8119f632bf239eca6d8"
+  },
+  {
+   "name": "000021BD.lsb",
+   "bytes": 40232,
+   "sha256": "3912335e2ce503dca5b9523fb80391e3df72f93aabdf3dc4118401104866fe11"
+  },
+  {
+   "name": "000021C3.lsb",
+   "bytes": 29644,
+   "sha256": "6677e64cb089a0bb729a00e7d4ad869da401897ab2a31ba847a3e067cc030944"
+  },
+  {
+   "name": "000021C9.lsb",
+   "bytes": 26931,
+   "sha256": "2a925ce06943b770fe79bea7de1170c5cbd69fd77a747d2db4684ca8cb7fdb92"
+  },
+  {
+   "name": "000021CF.lsb",
+   "bytes": 168658,
+   "sha256": "9ba3e85600cf0bf5b24bfdfa65a766dfd4d97f943a95cb821cf6076fd3b90cda"
+  },
+  {
+   "name": "000021D5.lsb",
+   "bytes": 8289,
+   "sha256": "6e894f5d0202e4f8d965570f5127804570a247545471002c41628aac1f1d12a1"
+  },
+  {
+   "name": "000021E2.lsb",
+   "bytes": 262198,
+   "sha256": "14b3c27b68322c1cc97123258e448375759eb9ce9976720f1c7a2b41026d9cb2"
+  },
+  {
+   "name": "000021FE.lsb",
+   "bytes": 4993,
+   "sha256": "cd342098877a1537d94cd1c52acab74c5326ee3544dbe79c8c3018e9d6fcdda4"
+  },
+  {
+   "name": "00002225.lsb",
+   "bytes": 83641,
+   "sha256": "e5c7e05a8f9655522e827d442656ef31800fa38c6650e04f4768177c977b3e7c"
+  },
+  {
+   "name": "00002268.lsb",
+   "bytes": 41070,
+   "sha256": "eaa8c0ec5aba0b39d7a3807b9217c3c05322ca6c97464a5d4b230600672c1659"
+  },
+  {
+   "name": "00002306.lsb",
+   "bytes": 17848,
+   "sha256": "82f63ceef8fde827fb3314b202a4adeae05eea25d3b9534e6860077fedaf5700"
+  },
+  {
+   "name": "00002317.lsb",
+   "bytes": 16898,
+   "sha256": "514eaaaced7f23415cc6d32e0d315f5bd0e650c67183f510975f6fddf5ac6510"
+  },
+  {
+   "name": "00002325.lsb",
+   "bytes": 11580,
+   "sha256": "3fe8774b29ec038b49bd698eaadc241c0f07f41a54e15bc483919a573ff34b64"
+  },
+  {
+   "name": "00002330.lsb",
+   "bytes": 23849,
+   "sha256": "f4315606526e83b20649b2eaaeb2d6b8fef9ee2d3950f3871ab462e0c86c301d"
+  },
+  {
+   "name": "00002340.lsb",
+   "bytes": 47162,
+   "sha256": "ed55775352ab09a7e0d680da8d3441297e98a2e0faa94211e917ac120b11da4c"
+  },
+  {
+   "name": "0000234B.lsb",
+   "bytes": 7456,
+   "sha256": "5e9e0aa401cc275a0eb01a0089fec2ed71fe008d91e9847e02b4dfb07e0079fb"
+  },
+  {
+   "name": "00002350.lsb",
+   "bytes": 6810,
+   "sha256": "201b7236dad4ef341cc719c9c365f1b18822c7cdafe3fe763932aff0d999eb2a"
+  },
+  {
+   "name": "00002355.lsb",
+   "bytes": 6760,
+   "sha256": "b846f540605da2fd92472811840d2c2c91596be8beda6a63abfa1ba83e863855"
+  },
+  {
+   "name": "0000235A.lsb",
+   "bytes": 22954,
+   "sha256": "69b63a55f0c22352614cc60ce15da74f435ae09c12a56b904c8aca49d46fb218"
+  },
+  {
+   "name": "000023AB.lsb",
+   "bytes": 26568,
+   "sha256": "914de4fc7f91d219ace1df3f613051682bb8349c07b7ed979e87f42009c713f1"
+  },
+  {
+   "name": "000023E7.lsb",
+   "bytes": 11145,
+   "sha256": "50fcf2da66978e7d7b0ad483205b3d86d32225dbde0bec82224eeaf04987eee6"
+  },
+  {
+   "name": "0000240C.lsb",
+   "bytes": 60931,
+   "sha256": "aa4ceb73f082d5d7b5445b956cb1a93a2168babd0c97cdd25654c56ff28f5d39"
+  },
+  {
+   "name": "0000241B.lsb",
+   "bytes": 49032,
+   "sha256": "d2861f51d1cfb7c0fe18fb33c7ead87760a5041d9c7896396dd4c49f9ba1d090"
+  },
+  {
+   "name": "00002420.lsb",
+   "bytes": 53927,
+   "sha256": "7c46cff416945d6958abf687c6f2168ab4687c93023d47c629d503dc618f3313"
+  },
+  {
+   "name": "00002427.lsb",
+   "bytes": 150464,
+   "sha256": "15a20868da359d7331c1103241e54187559d79840af20572b2f9305a4c8b3a92"
+  },
+  {
+   "name": "0000242E.lsb",
+   "bytes": 92645,
+   "sha256": "ab6146e69b91505394f71c683bc0d053f7c22ad1900a535502dbb96e815f1e97"
+  },
+  {
+   "name": "00002433.lsb",
+   "bytes": 59716,
+   "sha256": "ce5cffdfec208db9ee593618ef694511e6d6de48c4d6ec65c6eca8b121a4d2b6"
+  },
+  {
+   "name": "00002439.lsb",
+   "bytes": 83002,
+   "sha256": "2c661f7d76d13d984f27dfe2f2bb924a5c0a786d60de776fbba3f64b1ee20f7c"
+  },
+  {
+   "name": "0000243F.lsb",
+   "bytes": 62454,
+   "sha256": "9a6f8745a46a32a73d4adf0400045bfae37b2593eff4e398993f514eb95d36da"
+  },
+  {
+   "name": "00002444.lsb",
+   "bytes": 723699,
+   "sha256": "06d219894582d0e9571a749164e355c2b932cdbffb8a48b45a1929bef35d9bb3"
+  },
+  {
+   "name": "00002450.lsb",
+   "bytes": 154211,
+   "sha256": "3c507cc43ec5d0a97d7181dacea98b584cc24506e5bfdfeaa469d8bbe099597a"
+  },
+  {
+   "name": "00002457.lsb",
+   "bytes": 25318,
+   "sha256": "ba2c14c90655e690851a1e1317a0eecbccce34812c792ddb718fac7667538d01"
+  },
+  {
+   "name": "0000245F.lsb",
+   "bytes": 55781,
+   "sha256": "188e7377395ac2cc278fabcdb154b22f50f3c87f82aecdc6cbefe5fab4198b33"
+  },
+  {
+   "name": "00002464.lsb",
+   "bytes": 48503,
+   "sha256": "39a9b2512bf5d8aae25cda5532c5eda7c0f33cb4c888b865fc7ffa1bf12449ae"
+  },
+  {
+   "name": "0000246E.lsb",
+   "bytes": 144560,
+   "sha256": "5cf25c96d8273d98ef610d56794ab84d4770124f6b0684313a779ee6d12559eb"
+  },
+  {
+   "name": "00002473.lsb",
+   "bytes": 167496,
+   "sha256": "f0cc043597a1c08deb202fca3045318acdca911cc453f28a6afddcfe0e8a572a"
+  },
+  {
+   "name": "00002478.lsb",
+   "bytes": 47183,
+   "sha256": "eb0943ebbbfcc5af0dfd66802ed07733478f2bf169e3a40a48473b47b8089767"
+  },
+  {
+   "name": "AndroidFont.otf",
+   "bytes": 8482024,
+   "sha256": "82e56dae4263ad3fdf636f21f931de0e51b7bd77aa038f391957860aa80eba6c"
+  },
+  {
+   "name": "MSPGothic.otf",
+   "bytes": 8482020,
+   "sha256": "a2b93e6c2db05d6bbbf6f27d413ec73269735b7b679019c8a5aa9670ff0ffbf2"
+  },
+  {
+   "name": "OriginalUI.otf",
+   "bytes": 8738720,
+   "sha256": "990476fb7b1cc9d2873e86616451404cf66707dc06377cc348d4a49f3cf41ab3"
+  },
+  {
+   "name": "translations\\zh.toml",
+   "bytes": 6103213,
+   "sha256": "9087495c2e6d58336bef3ad3f116f88b27cd4acc5c6f6857f1b6f09d7eb73e45"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\_文字を消す(選択).gal",
+   "bytes": 5098,
+   "sha256": "e344b6b60ae47c9d8d172b3550ea20f1e46f3db591555a7d61ed4e022e520321"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\_文字を消す.gal",
+   "bytes": 5160,
+   "sha256": "b75439d3dbc691468330b16facba175aa044499baa9440f947adc2cbe9ba6744"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\オプション(選択).gal",
+   "bytes": 2819,
+   "sha256": "aeb2aee186d4b17352826a77438a3c9dc32c529610b8ee54593700e5c7f4cea7"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\オプション.gal",
+   "bytes": 2837,
+   "sha256": "089c7b5064eeb69ec89dc8b9b3fb832aa0cb46797d45db88771dd6b3dcbb856a"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\ゲーム終了(選択).gal",
+   "bytes": 5260,
+   "sha256": "30a2632779c11e612c1bd13b3e463a8eadccdee5b7bb6658862bdc1946628b68"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\ゲーム終了.gal",
+   "bytes": 5322,
+   "sha256": "996a669d1b7666e4a44d66ef0ebf01c54ad8fae695012301c68a7b22073d7fed"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\サウンドを再生する(ON).gal",
+   "bytes": 4832,
+   "sha256": "1ff18d0b7073fb97116d2234c83f134434285243b40fe5bd9934cd093f1f49ec"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\サウンドを再生する(選択).gal",
+   "bytes": 5145,
+   "sha256": "e949ac5e545a8c787b1bc3216f64907b2d989eb3b2202a798430719d5af632ec"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\サウンドを再生する.gal",
+   "bytes": 5149,
+   "sha256": "99c8e60d1f2cb0df259891ecc1f895edacd23b2997bfbd1247b26d72e570e827"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\シナリオ回想(選択).gal",
+   "bytes": 4254,
+   "sha256": "efea22ceee5ba5db07515911ed938301aaf1b9b341f8e14104cf5060c46bdc93"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\シナリオ回想.gal",
+   "bytes": 4262,
+   "sha256": "2819fe7808f75dc5da1ce2f86691ca7168e20671a0807c0ce5dc7ef3d6a58f0e"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\セリフ(選択).gal",
+   "bytes": 2268,
+   "sha256": "e2ff55f1338a2158c2d1c266ffdea23910f516537eba10a44133da9a72edbf49"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\セリフ.gal",
+   "bytes": 2291,
+   "sha256": "6e50e385491a5faecfd069f5de3961a2f169c07032a5e0cbfa479d847122d94b"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\セーブ(選択).gal",
+   "bytes": 2625,
+   "sha256": "dcb2311045c9d650600cca885c72282d1c48ee0b0995fbf7471716f3045085ea"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\セーブ.gal",
+   "bytes": 2626,
+   "sha256": "7b1745db268ac04b10601ced4c075ad24fcc4c3f8f53c41b4458f5b6d881fbdc"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\タイトル画面に戻る(選択).gal",
+   "bytes": 5005,
+   "sha256": "508f6c0fded9731944a4d0c205bdb5bebf1b50a1e99bf67f68dddf58e5ee263e"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\タイトル画面に戻る.gal",
+   "bytes": 5031,
+   "sha256": "43f8a31a0344ce9e02d15f47cbe2204a3e4ab98c77172a8712817b28a8a1a74c"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\テキスト速度(選択).gal",
+   "bytes": 4949,
+   "sha256": "f8308231c1ccd1ee50c839cc780a57041e6f282511439e9ff26cdf78656855bc"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\テキスト速度.gal",
+   "bytes": 5002,
+   "sha256": "6a6b3fb8483cd4e94bfb9f0257a07e7190aeda96f4914a30f302588f54ade588"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\ディスプレイモード(選択).gal",
+   "bytes": 4922,
+   "sha256": "04cc44a92473e054ca89c3b53e3336700c5c90fc2485316e482664e3911e3992"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\ディスプレイモード.gal",
+   "bytes": 4970,
+   "sha256": "c3827b57ee9531309f24c82e78b35a10745c35b94b63f1894e87f4757757e8cb"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\フォント選択(選択).gal",
+   "bytes": 5112,
+   "sha256": "241d896965bd946c784b6d71954ec96604ac614a370cc1f140ae2e2726eaf82e"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\フォント選択.gal",
+   "bytes": 5146,
+   "sha256": "7d254bea7cd9349097f4066292a3527ee3bc1a0b9e277dc2186016e187988968"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\フルスクリーン(ON).gal",
+   "bytes": 2567,
+   "sha256": "7a54e1fbf074cdfbdd6009abec0caf40510356bdbe4accf267da0c19402372be"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\フルスクリーン(選択).gal",
+   "bytes": 2723,
+   "sha256": "e86f13ee8aba90993d31519880df08c107cf9f64be3ae43ac7b5f7e9df29925a"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\フルスクリーン.gal",
+   "bytes": 2709,
+   "sha256": "1e47bf83e86741bd10942dfcb3782be86f0d1983bd83a831d9315128a4e0146a"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\ロード(選択).gal",
+   "bytes": 2968,
+   "sha256": "282bf520ee7cc2b4de6018101ee6f26d390e651d051646dbb61f56b024da400b"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\ロード.gal",
+   "bytes": 2981,
+   "sha256": "0be4554a11d1b3b894d8a41fee8dd838c2e559180f14b92b8e30b999659b8428"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\効果音(選択).gal",
+   "bytes": 2895,
+   "sha256": "a0ed537eddc6fa2ef5c6accc9a120aafd031d561884114319cb7167c0ceed15e"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\効果音.gal",
+   "bytes": 2906,
+   "sha256": "9d86d4ae79623c4e22802e06cf786471d5b3919adee89ef3a7379cb1c4af9ef3"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\文字を消す(選択).gal",
+   "bytes": 4476,
+   "sha256": "5206a4607e47d6d18a32918e17dba2d8ce91648553d047a2f63c50c7572db2c5"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\文字を消す.gal",
+   "bytes": 1737,
+   "sha256": "03c993a0af368e37df6230dc611911ad08c600709864bfff8d95d9272ad49286"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\既読文章をスキップ(ON).gal",
+   "bytes": 4916,
+   "sha256": "1873de676634cb73e0049c73bb3665019b7c047d7b83fac9e5fe6788eacaf47f"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\既読文章をスキップ(選択).gal",
+   "bytes": 5212,
+   "sha256": "32bffa72eed54b6c7fad8b1b8c4189283cf45ee161936ef7a1521362f3d9a900"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\既読文章をスキップ.gal",
+   "bytes": 5278,
+   "sha256": "62927a2a2fccd73c8d327285ace04ba93010f6bf85c741982b8bf4fe46a1d71c"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\終了(選択).gal",
+   "bytes": 2239,
+   "sha256": "b8438ed5f09d5ba585ac0fa0973f2c157c18a1379a7890309e2243569c79cbe6"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\終了.gal",
+   "bytes": 2271,
+   "sha256": "8e8a8aae6cd38bfff2ba9075e2e8c3f73acd885488ad64218a9861bbd5e169a1"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\自動テキスト送り(選択).gal",
+   "bytes": 5114,
+   "sha256": "7cfe2d7db39d96eaeaca5fb7a77c41571ea812988e944a0906eaafbdb36cc49a"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\自動テキスト送り.gal",
+   "bytes": 5172,
+   "sha256": "a6d10008908d1b21ef3a0dd6f04feba36c106eced5c53567d8a490d9f5f416f0"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\自動テキスト送り速度(選択).gal",
+   "bytes": 4858,
+   "sha256": "0012da5faba74ca8c4d8e6303453845eb5f8047c26bc1b52c1593d534fa8784d"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\自動テキスト送り速度.gal",
+   "bytes": 4907,
+   "sha256": "3a7d92e884fe77d54ad96cc5dbfdff6f4be8be8363c5e42fe5dd2f82933b22cd"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\読んだ文章を飛ばす(選択).gal",
+   "bytes": 5212,
+   "sha256": "32bffa72eed54b6c7fad8b1b8c4189283cf45ee161936ef7a1521362f3d9a900"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\読んだ文章を飛ばす.gal",
+   "bytes": 5278,
+   "sha256": "62927a2a2fccd73c8d327285ace04ba93010f6bf85c741982b8bf4fe46a1d71c"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\音量調整(選択).gal",
+   "bytes": 2038,
+   "sha256": "2f2129b15643050accacfcd83e8749e009526ec95a71eb041a32755d7c21ee9d"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\音量調整.gal",
+   "bytes": 2051,
+   "sha256": "54edd1b4c6d027485a5d29dc9df0f7ff6786c9e87f3bab9229c1949d1582a2a4"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\ＭＩＤＩ出力ポート(選択).gal",
+   "bytes": 3250,
+   "sha256": "3f8d142ea54104ea059d33ccd0a13b6cd660ef061a5da8af30cf994c245ac538"
+  },
+  {
+   "name": "グラフィック\\インターフェース\\システムメニュー\\ＭＩＤＩ出力ポート.gal",
+   "bytes": 3263,
+   "sha256": "99265688c9aeadc75298911bcac75c613c9c0820d9785dbae5bef4f1c10e16b8"
+  },
+  {
+   "name": "グラフィック\\システム\\いいえ.gal",
+   "bytes": 3272,
+   "sha256": "fb43b1060abef5f99093efa2eb1fc74f105cfc68ca0bfcd89f258a9df6307320"
+  },
+  {
+   "name": "グラフィック\\システム\\いいえs.gal",
+   "bytes": 3717,
+   "sha256": "fae95152395f41d391ef8afb2a0c6529128414b577197f822ccf651937b0ba2d"
+  },
+  {
+   "name": "グラフィック\\システム\\はい.gal",
+   "bytes": 2698,
+   "sha256": "975f41d24beb72e8c07a2557ce59730a5700f1e9906813cb4894de45b46928d1"
+  },
+  {
+   "name": "グラフィック\\システム\\はいs.gal",
+   "bytes": 3098,
+   "sha256": "3bc86e4f890777c678f3ec298ab63aa54fde78f87a36b7aca6053729c41b5cb8"
+  },
+  {
+   "name": "グラフィック\\システム\\はい黒.gal",
+   "bytes": 2722,
+   "sha256": "368d4af085be40196893d91a04588c7930b0b4a5fa16b8ec8d9155132cbfe179"
+  },
+  {
+   "name": "グラフィック\\システム\\シナリオ終わり\\終わりあらすじ.gal",
+   "bytes": 5653,
+   "sha256": "1b43bf0eadddf585e50abe88e03f99417fd908b7fc22810b7b201e8c02724517"
+  },
+  {
+   "name": "グラフィック\\システム\\シナリオ終わり\\終わりあらすじs.gal",
+   "bytes": 6379,
+   "sha256": "b925fcbb5aa6da283f0a19ac27134cd390b6eb908a47f62373cb7a50fb5693fc"
+  },
+  {
+   "name": "グラフィック\\システム\\シナリオ終わり\\終わりシナリオの続きへ.gal",
+   "bytes": 4763,
+   "sha256": "1b2cb72a2cfbc85cfd8837248ac219707a69281395e4b269ebb3a760de58d686"
+  },
+  {
+   "name": "グラフィック\\システム\\シナリオ終わり\\終わりシナリオの続きへs.gal",
+   "bytes": 4434,
+   "sha256": "362a32d9d61b12babdbefd6fdf38d10c556a09c2afc6bbab9a422269e3517af4"
+  },
+  {
+   "name": "グラフィック\\システム\\シナリオ終わり\\終わりシナリオナビへ.gal",
+   "bytes": 4381,
+   "sha256": "210d104e3733a4db7c1649ab970410844c7d6858066e211e551717d2e3e3fec4"
+  },
+  {
+   "name": "グラフィック\\システム\\シナリオ終わり\\終わりシナリオナビへs.gal",
+   "bytes": 4179,
+   "sha256": "a0c153f6e3cb30b8f6b5346910ff92ac6c3854abc85045cd34a894e0d49f8441"
+  },
+  {
+   "name": "グラフィック\\システム\\シナリオ終わり\\終わりリファレンスへ.gal",
+   "bytes": 3609,
+   "sha256": "62284b38591e2618ec099121525fe306997ecf86d7dd3ad2c573d6b95d01a65a"
+  },
+  {
+   "name": "グラフィック\\システム\\シナリオ終わり\\終わりリファレンスへs.gal",
+   "bytes": 3938,
+   "sha256": "992bfbe45ce9dfd728cb0cf73ca08e574df8368d86a93d12695b751b99eb74ce"
+  },
+  {
+   "name": "グラフィック\\システム\\シナリオ終わり\\終わりルートあらすじボタン.gal",
+   "bytes": 8577,
+   "sha256": "9d8ff1004a6994baaeb43da218d87376e611b457e8f4636cebcba92a42872a37"
+  },
+  {
+   "name": "グラフィック\\システム\\シナリオ終わり\\終わりルートあらすじボタンs.gal",
+   "bytes": 9339,
+   "sha256": "f105f5c1dc7d62e76045e5941c19a8029c9a9453c81338ae56db401ca0967a11"
+  },
+  {
+   "name": "グラフィック\\システム\\シナリオ終わり\\終わり事典へ.gal",
+   "bytes": 3332,
+   "sha256": "abfa6161e7b94cd1a6061791c5e416ad029d66d8e0ba253127f7b9de694293b6"
+  },
+  {
+   "name": "グラフィック\\システム\\シナリオ終わり\\終わり事典へs.gal",
+   "bytes": 3602,
+   "sha256": "25ed5bcf7ab40859ee49fc281c44dd832866bf9a11581e49c9e67bcb1542dfab"
+  },
+  {
+   "name": "グラフィック\\システム\\セーブロード\\セーブタイトル.gal",
+   "bytes": 2217,
+   "sha256": "db12131f97f4cd3b66586bcb91376d7be2b8f167e85157c5c3749a7c97620a74"
+  },
+  {
+   "name": "グラフィック\\システム\\セーブロード\\ロードタイトル.gal",
+   "bytes": 2670,
+   "sha256": "88762407049803a71fb7077fe97d8c76fc6aabeede660641bb98b0668f6582c3"
+  },
+  {
+   "name": "グラフィック\\システム\\セーブロード\\完了.gal",
+   "bytes": 3310,
+   "sha256": "191eb02ee553a9238e92d4e42bc2e5ce2d0e29b31f7548dbc188b5156bddbfa8"
+  },
+  {
+   "name": "グラフィック\\システム\\セーブロード\\完了s.gal",
+   "bytes": 3607,
+   "sha256": "0b0b0fd6e804ead70bcf2509ad0062e38064fa4410fd809893b7be9711c735cd"
+  },
+  {
+   "name": "グラフィック\\システム\\セーブロード\\消去.gal",
+   "bytes": 6635,
+   "sha256": "d8566d6f28d8db6dd5514ef6514c889dd67f4e5b0da0cd7f1b81fe9f2585de7d"
+  },
+  {
+   "name": "グラフィック\\システム\\セーブロード\\消去s.gal",
+   "bytes": 6076,
+   "sha256": "b1f90612c13b1a02cbb5e669d5074dcc36f3248cc913a18a556a122963b062b5"
+  },
+  {
+   "name": "グラフィック\\システム\\テスト.gal",
+   "bytes": 7034,
+   "sha256": "7b1ef5061ba8bba4f9750d7ff4ecd4c6f974bc7e28ed1546346826b60696bcca"
+  },
+  {
+   "name": "グラフィック\\システム\\テストs.gal",
+   "bytes": 7246,
+   "sha256": "c1a80d6fdace9b7e39556df39be1abf9c6483905a65eba336fa5b32fb94de967"
+  },
+  {
+   "name": "グラフィック\\システム\\ヘルプ.gal",
+   "bytes": 1705,
+   "sha256": "1b60c26eb96d75b2df417ccf2d800c2afbe5551f94fe4941a26ed8fba5530d6f"
+  },
+  {
+   "name": "グラフィック\\システム\\ヘルプs.gal",
+   "bytes": 1729,
+   "sha256": "00396873dbb860e8120d1e174110a0dd0c568055427cf844bbdd7df5eb4889a7"
+  },
+  {
+   "name": "グラフィック\\システム\\メニューバー.gal",
+   "bytes": 8398,
+   "sha256": "e34b48693cd352674c9ae9b3aa7ef193a745320e369883004b9aa406b29aee67"
+  },
+  {
+   "name": "グラフィック\\システム\\メニューバー黒.gal",
+   "bytes": 6835,
+   "sha256": "61def06ab26f79e45b2f3c9c7bea7530bad6427da01f5ce6df17e572e1a1bf88"
+  },
+  {
+   "name": "グラフィック\\システム\\リファレンス見ない.gal",
+   "bytes": 3019,
+   "sha256": "6a88033dc8e0a48fa5271e5be9196e682ec1ffcbecb82de090f294f72ba0d7fc"
+  },
+  {
+   "name": "グラフィック\\システム\\リファレンス見ないs.gal",
+   "bytes": 4230,
+   "sha256": "030363bfc425586b3bd2bb9800e661adae1799eb29ea50ad17fca2a5335411b2"
+  },
+  {
+   "name": "グラフィック\\システム\\リファレンス見る.gal",
+   "bytes": 2809,
+   "sha256": "358f7656bbeb2aa9f9f69bdf83d9b2005c3fdaa149e9650c0d6c6f00bf02a1b8"
+  },
+  {
+   "name": "グラフィック\\システム\\リファレンス見るs.gal",
+   "bytes": 4163,
+   "sha256": "0e9955b75d9d9ae25fed55c5d2fc4f17bc1b5f26b1fe30cc9195860b551f7d98"
+  },
+  {
+   "name": "グラフィック\\システム\\リファレンス見る見ない.gal",
+   "bytes": 18450,
+   "sha256": "a3602024bfad779937590c7500213a1900876cc0cbfd1403fe10bfe02a3c43a5"
+  },
+  {
+   "name": "グラフィック\\システム\\リファレンス見る見ないテキスト.gal",
+   "bytes": 8784,
+   "sha256": "165f9f4997d9f170523e787a2db334070784153adf01affcdc5e9bac1e8a2b8a"
+  },
+  {
+   "name": "グラフィック\\システム\\リファレンス見る見ない末端.gal",
+   "bytes": 18450,
+   "sha256": "a3602024bfad779937590c7500213a1900876cc0cbfd1403fe10bfe02a3c43a5"
+  },
+  {
+   "name": "グラフィック\\システム\\ログ表示中.gal",
+   "bytes": 9979,
+   "sha256": "20bc57e4be88f3b8379eb346b32a9c3b8a13a2ac1ae1123a518103d590aa1a73"
+  },
+  {
+   "name": "グラフィック\\システム\\裏ルートへ.gal",
+   "bytes": 3974,
+   "sha256": "8e85fd967f14de223cba70b0ef9eb1c3f989b784ef3c48a453d1e28eb96ef73e"
+  },
+  {
+   "name": "グラフィック\\システム\\裏ルートへ2.gal",
+   "bytes": 4442,
+   "sha256": "6d11e2a20efbeaf57a378e0426099d47c8d746912ae21e0cd7680ca42c6e0e40"
+  },
+  {
+   "name": "グラフィック\\システム\\裏ルートへ3.gal",
+   "bytes": 4384,
+   "sha256": "41f93ebdf6c7c7c2680aae0b41853718d586b4edffd4a474ca8bdedeed10500d"
+  },
+  {
+   "name": "グラフィック\\システム\\裏ルートへ4.gal",
+   "bytes": 4021,
+   "sha256": "24f4d12c30639e9020e8cc1728831dc2e4f12b0ad3ea68b9623614e355271e9b"
+  },
+  {
+   "name": "グラフィック\\シナリオナビ\\このシナリオを開始.gal",
+   "bytes": 4504,
+   "sha256": "7445165c2313792911504b19e85d770cee9c49fbec3c65b115655089fca53a9c"
+  },
+  {
+   "name": "グラフィック\\シナリオナビ\\このシナリオを開始s.gal",
+   "bytes": 4825,
+   "sha256": "64a01d20ef05e9d3b615ca2d83c6af7b8e3a0a6fa33caa550e89cd4841efc740"
+  },
+  {
+   "name": "グラフィック\\シナリオナビ\\キャンセル.gal",
+   "bytes": 2669,
+   "sha256": "b3ed2de01aaf3753d8bcc677629637c8ec564ee659988025af2b8870f5569a35"
+  },
+  {
+   "name": "グラフィック\\シナリオナビ\\キャンセルｓ.gal",
+   "bytes": 2805,
+   "sha256": "5f230549e0d8ec5552c37e3c6032dc9852a23a3b3efc90964db886ae27427099"
+  },
+  {
+   "name": "グラフィック\\シナリオナビ\\タイトル.gal",
+   "bytes": 4770,
+   "sha256": "c775d4f12e319ecb06df2baaff1b39b1e14a2fb52ad747abdc95611b6eda0466"
+  },
+  {
+   "name": "グラフィック\\シナリオナビ\\ルート1.gal",
+   "bytes": 3091,
+   "sha256": "c771ec039c2969555dc63e9e836a75a5558aecaec12dde19284ce4c735794b5c"
+  },
+  {
+   "name": "グラフィック\\シナリオナビ\\ルート1s.gal",
+   "bytes": 3251,
+   "sha256": "2d1bc67296d456b65c2cdca0ba0c6577a82967f38b37314fcd96e94836187ec9"
+  },
+  {
+   "name": "グラフィック\\シナリオナビ\\ルート2.gal",
+   "bytes": 3734,
+   "sha256": "68ce41ba4f4ffa7f0ec1d79ffcbd73ebe93dfdaf4bda1f4c59f068af42f7f170"
+  },
+  {
+   "name": "グラフィック\\シナリオナビ\\ルート2s.gal",
+   "bytes": 3942,
+   "sha256": "afad2ca89bdd70e87b0941042c6adddb1223c9debb32e76ade9f11284192be02"
+  },
+  {
+   "name": "グラフィック\\シナリオナビ\\ロック直前から.gal",
+   "bytes": 5413,
+   "sha256": "d7c2f0b02b7238d7d0671cf2201522dcc6b511aeb8042fdb78e8ffd90a8f0759"
+  },
+  {
+   "name": "グラフィック\\シナリオナビ\\ロック直前からs.gal",
+   "bytes": 5709,
+   "sha256": "f24cb9a81cf93f14a398d9c5f1c3716f1bd6e991e31986392323b0654750ed81"
+  },
+  {
+   "name": "グラフィック\\シナリオナビ\\ロード後.gal",
+   "bytes": 5300,
+   "sha256": "52e03094e99dcc6fece0cc496b550b2463c7f512f2dfa99f40e710946f7c8663"
+  },
+  {
+   "name": "グラフィック\\シナリオナビ\\中断.gal",
+   "bytes": 1142,
+   "sha256": "b3e3c0eafb220d636047200e73f8920515614ed6ec3e59b97b9faf2d05c39f0c"
+  },
+  {
+   "name": "グラフィック\\シナリオナビ\\分岐.gal",
+   "bytes": 828,
+   "sha256": "cd84bca491b199dbf7c37e3016b4486682300bfd46554756371a45099b99e56c"
+  },
+  {
+   "name": "グラフィック\\シナリオナビ\\分岐直前から.gal",
+   "bytes": 5454,
+   "sha256": "77fce528f9d2f2ef09135953275eb3e86012c433b655704e8f7c7acf5a6c9307"
+  },
+  {
+   "name": "グラフィック\\シナリオナビ\\分岐直前から灰.gal",
+   "bytes": 6514,
+   "sha256": "dceca6df4f1dab9fa029e94cb8464cbb3bb71280a89a3f01299df47e2127089c"
+  },
+  {
+   "name": "グラフィック\\シナリオナビ\\実況.gal",
+   "bytes": 1388,
+   "sha256": "557d72bead6e4c6b1371d44bdc5be5848bb7ff23fe4db413be993dc946a94947"
+  },
+  {
+   "name": "グラフィック\\シナリオナビ\\実況2.gal",
+   "bytes": 1259,
+   "sha256": "71f08ced9b52627a7a7d892fdc1e377a545ab915b890ca42a4239bc0064ab092"
+  },
+  {
+   "name": "グラフィック\\シナリオナビ\\最初から.gal",
+   "bytes": 3788,
+   "sha256": "7fd20fecb3670aba66bfee2eb0d842ec3c2789b7ee08928337f6364a597ca570"
+  },
+  {
+   "name": "グラフィック\\シナリオナビ\\最初からs.gal",
+   "bytes": 3980,
+   "sha256": "3650177a70ba392ba9cb8b2d50afe1639e4df52ca913f61cc396b8a751044dc8"
+  },
+  {
+   "name": "グラフィック\\シナリオナビ\\確認.gal",
+   "bytes": 2554,
+   "sha256": "d15c83ad848234809c71eb5f3e1357b86682800ad8356b7f12b59f8a3b52bdbe"
+  },
+  {
+   "name": "グラフィック\\シナリオナビ\\確認s.gal",
+   "bytes": 2838,
+   "sha256": "6d161be8b483be0e0c4de64f4688888514ed63ea41726e5b319b929f0cf9f0b8"
+  },
+  {
+   "name": "グラフィック\\シナリオナビ\\裏.gal",
+   "bytes": 467,
+   "sha256": "ee7b969e553bdda7b9f96ded3a770c03d567ffbe729c336244bfaa84898ae05b"
+  },
+  {
+   "name": "グラフィック\\シナリオナビ\\裏2.gal",
+   "bytes": 451,
+   "sha256": "5ce2868fa0d4a182c438f4dbf318ef8df9b5ea207dafc41238c686119d3e2b3a"
+  },
+  {
+   "name": "グラフィック\\シナリオナビ\\裏分岐.gal",
+   "bytes": 1026,
+   "sha256": "b4bef8e29f6e89037a6bddb81fc48b810b9c0de8f4935a54acba5e0dadb5183a"
+  },
+  {
+   "name": "グラフィック\\シナリオナビ\\裏分岐2.gal",
+   "bytes": 962,
+   "sha256": "8f67429b3fd4220ed6ab24705113b5a7a781ab536712d446d53c186a31560cd4"
+  },
+  {
+   "name": "グラフィック\\シナリオナビ\\開始.gal",
+   "bytes": 2213,
+   "sha256": "ec17012be12891e9207d53b987864aa29667629e6a171a7e9a27c8cc13020354"
+  },
+  {
+   "name": "グラフィック\\シナリオナビ\\開始s.gal",
+   "bytes": 2351,
+   "sha256": "6535553aad3a00c3ede19a7ac2b89650596bb55aa92d1eea88673e8877282345"
+  },
+  {
+   "name": "グラフィック\\シナリオナビ\\雑談解禁.gal",
+   "bytes": 3475,
+   "sha256": "85ce8fb27b8e6323546eb805359cbc50af13a1d6e103bc4b142e5f88f73771cb"
+  },
+  {
+   "name": "グラフィック\\シナリオナビ\\雑談解禁2.gal",
+   "bytes": 3491,
+   "sha256": "3ec5a5a51efa8c97cbece49938e08ba4017e246cdfb96d5af9ca395aa13a46a4"
+  },
+  {
+   "name": "グラフィック\\タイトル\\credit.gal",
+   "bytes": 15510,
+   "sha256": "ef8fdf7d95aab36073e727463de3c409fbb0e405c44807e5298599983c871fbe"
+  },
+  {
+   "name": "グラフィック\\タイトル\\ドキュメント.gal",
+   "bytes": 2106,
+   "sha256": "dc9cb3145c24f4cc4a0c182fce0659d6a8dbc88e7484135de44bc0e838f4190e"
+  },
+  {
+   "name": "グラフィック\\タイトル\\ドキュメント黒.gal",
+   "bytes": 2977,
+   "sha256": "f56844c486e48830f5e736c69d6bcf5bc7b966b88848a7a77d8d92a7e359a01b"
+  },
+  {
+   "name": "グラフィック\\タイトル\\リファレンス.gal",
+   "bytes": 4515,
+   "sha256": "abeffea3ed4935d84166a94572ab8b850b55e46157fff2b95b0c889dfb793901"
+  },
+  {
+   "name": "グラフィック\\タイトル\\リファレンス黒.gal",
+   "bytes": 5989,
+   "sha256": "13e1abe390f3bb37b2f4ab240e949445859cc0ea6283b931efe25a1e5e05cc34"
+  },
+  {
+   "name": "グラフィック\\タイトル\\中断.gal",
+   "bytes": 4954,
+   "sha256": "d01a088c2b809eecd30030c853b8f4c74172fa04beb605ef8a9edcad9d123c72"
+  },
+  {
+   "name": "グラフィック\\タイトル\\中断黒.gal",
+   "bytes": 6820,
+   "sha256": "d58c38091fb4467e70e13929c2a2178f3d031710efdd8148642d67376b464fad"
+  },
+  {
+   "name": "グラフィック\\タイトル\\了承しない.gal",
+   "bytes": 2676,
+   "sha256": "4209ea23d58ef6b3d61f6b9a51b50d292d07b2434abb18ec6dc7540de16a6bc7"
+  },
+  {
+   "name": "グラフィック\\タイトル\\了承する.gal",
+   "bytes": 2455,
+   "sha256": "59d7c4e73ba08d8d9b8465b1d8028a4f43d525b460f4995d59dff4f85c3f0159"
+  },
+  {
+   "name": "グラフィック\\タイトル\\開始.gal",
+   "bytes": 2005,
+   "sha256": "c00fde242716f9eec9b02e61ea0fc9d92224418e0959935bb1e7e0ec45cff26d"
+  },
+  {
+   "name": "グラフィック\\タイトル\\雑談.gal",
+   "bytes": 2703,
+   "sha256": "db12c3e1781c84a5e066c3e3ead7174acf652ab6fe2563e566e9ef7cffb86b19"
+  },
+  {
+   "name": "グラフィック\\タイトル\\雑談黒.gal",
+   "bytes": 3762,
+   "sha256": "2c561feab1662fd1f84ab9d141b4cdd01dc7d0af7fe2ce66d4f9a729ba2d7df0"
+  },
+  {
+   "name": "グラフィック\\ドキュメント\\empty大.gal",
+   "bytes": 1524,
+   "sha256": "5b1c306c9b48a3391fcbe5dbebd7d8d45a2aed607e0a9829ba14fae4b4798019"
+  },
+  {
+   "name": "グラフィック\\ドキュメント\\empty小.gal",
+   "bytes": 969,
+   "sha256": "d30e511e57b2c0787debe8a8a322094dae45ed1baaa0e325d968dac65239d197"
+  },
+  {
+   "name": "グラフィック\\ドキュメント\\いいえ.gal",
+   "bytes": 862,
+   "sha256": "00ae61b7920b3a475134cb4722410ac8020167c19df1ca1104c6cf43ab5440b0"
+  },
+  {
+   "name": "グラフィック\\ドキュメント\\いいえs.gal",
+   "bytes": 803,
+   "sha256": "971685fcb1ff3b67376522887518b4ed38c6b1c831623f88fae5b3663ed5c21f"
+  },
+  {
+   "name": "グラフィック\\ドキュメント\\はい.gal",
+   "bytes": 859,
+   "sha256": "ba5e2adcfa93f24e87065013b677b0748a889e652433fdc45fe9a261484f0fdb"
+  },
+  {
+   "name": "グラフィック\\ドキュメント\\はいs.gal",
+   "bytes": 801,
+   "sha256": "02dfff0dd2e4e0602bd30fdf2026266667acc026c40c355413342b68b5729237"
+  },
+  {
+   "name": "グラフィック\\ドキュメント\\アルバムタグ.gal",
+   "bytes": 1716,
+   "sha256": "4505e74f36d84e3825a138cac8a769771839c30a4600a0f2a1295437b2ffeb5b"
+  },
+  {
+   "name": "グラフィック\\ドキュメント\\アルバムタグs.gal",
+   "bytes": 1601,
+   "sha256": "5fa2766100e22de6b300912f35645cd172f9021e68c0e12e601ab87cfcccd37f"
+  },
+  {
+   "name": "グラフィック\\ドキュメント\\キャンセル.gal",
+   "bytes": 1321,
+   "sha256": "c838da08db0ac8bfc8bdfe1a7dc47083b7acfcef975b605b0f7ba67761937410"
+  },
+  {
+   "name": "グラフィック\\ドキュメント\\キャンセルs.gal",
+   "bytes": 1178,
+   "sha256": "aa85e3a693a469cb5762afbfc8099ae9e1e522a8341a75ec2f1ba38256e5eb7a"
+  },
+  {
+   "name": "グラフィック\\ドキュメント\\コメント管理.gal",
+   "bytes": 2544,
+   "sha256": "dc388aed84683d885839451097e1aeb1062083cd1dea25222d052cc0ff867f06"
+  },
+  {
+   "name": "グラフィック\\ドキュメント\\コメント管理s.gal",
+   "bytes": 2504,
+   "sha256": "296126cbd94e328d159a18855cbb5b45ebb14f4170608841da92d032800c896c"
+  },
+  {
+   "name": "グラフィック\\ドキュメント\\タイトル.gal",
+   "bytes": 2494,
+   "sha256": "6b48d20ace424eb07bfb841c8e6aab55168e321cadb33aa4ceaaab5184397b9e"
+  },
+  {
+   "name": "グラフィック\\ドキュメント\\メモタグ.gal",
+   "bytes": 1630,
+   "sha256": "5de08474a024b70a97f02b1d19e3834b6e7cf2b515fc93da2a3ebb3875a12cbf"
+  },
+  {
+   "name": "グラフィック\\ドキュメント\\メモタグs.gal",
+   "bytes": 1571,
+   "sha256": "ffd033a67087a8d5eb70682702e01f2d1629d4163146e14b65a58f10c69eb325"
+  },
+  {
+   "name": "グラフィック\\ドキュメント\\写真削除.gal",
+   "bytes": 2165,
+   "sha256": "de179e26cc858ce02710d622ff66489c8231db1b9eb7007bbd4dac6c5965c792"
+  },
+  {
+   "name": "グラフィック\\ドキュメント\\写真削除s.gal",
+   "bytes": 2139,
+   "sha256": "a04699aa8faa751ac344ec027e8d6fd9ba3418f5df53f6dc44a92969d16da001"
+  },
+  {
+   "name": "グラフィック\\ドキュメント\\削除.gal",
+   "bytes": 853,
+   "sha256": "3eebb2261f5558fd98e12d8a0125732cf065e69306dd197c0664b9b0a37f2e31"
+  },
+  {
+   "name": "グラフィック\\ドキュメント\\削除s.gal",
+   "bytes": 833,
+   "sha256": "f1830efe448256157f18fc95c412c2c6893c0dca1fb3c65e143128c86cc3184d"
+  },
+  {
+   "name": "グラフィック\\ドキュメント\\名前管理.gal",
+   "bytes": 2290,
+   "sha256": "706b1cc1ec8d7f3deb39eb26de3be653982b27d8e3243ce5ff103f4fdcecfd07"
+  },
+  {
+   "name": "グラフィック\\ドキュメント\\名前管理s.gal",
+   "bytes": 2292,
+   "sha256": "d0e23946b2fde126bd0f55eee27e2cafad85be22d6d4ef92259619ea03a02acd"
+  },
+  {
+   "name": "グラフィック\\メニュー\\シナリオナビ.gal",
+   "bytes": 9461,
+   "sha256": "52f268fbba8407dea36336b58333f3bf23b9bf02bb0d7f6d918d7b2b5aa764d2"
+  },
+  {
+   "name": "グラフィック\\メニュー\\シナリオナビオン.gal",
+   "bytes": 15502,
+   "sha256": "5812750d95ac0d4618b0d70ff64900f68e536c0619e2ac12d5990822445cca8d"
+  },
+  {
+   "name": "グラフィック\\メニュー\\メインメニュー.gal",
+   "bytes": 26586,
+   "sha256": "4b49f8a15c62c2051cdf634fa7c53722dcd02b81c220645997fbb25a1e9b52d2"
+  },
+  {
+   "name": "グラフィック\\メニュー\\リファレンス.gal",
+   "bytes": 6541,
+   "sha256": "e1301bbf17c1a20238ab17a8aef245983d714e6c1e83996aa074bb2abcf9666b"
+  },
+  {
+   "name": "グラフィック\\メニュー\\リファレンスオン.gal",
+   "bytes": 12155,
+   "sha256": "513200b0932869867a46c7de677d686bff56899c71ca869a0a44a4b56cd34827"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\_リファレンス.gal",
+   "bytes": 1712,
+   "sha256": "3a0572473fdd28ae99c6851beab81b1f4441687849d58cb3688f3278293245c7"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\_リファレンスs.gal",
+   "bytes": 1654,
+   "sha256": "afb555de621b046add4d38269c1398a463b10a6a311ec2cc436b401a50ba079a"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\_ワード.gal",
+   "bytes": 1483,
+   "sha256": "e88d3e44e4503c3d8265d9970a33ee137376b73cac49d248e021495836302fbb"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\_ワードs.gal",
+   "bytes": 1434,
+   "sha256": "ef24b121586db35d8c512c80e119ab3b929291b1a34b54dfab247a5de384b901"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\_雑談.gal",
+   "bytes": 1874,
+   "sha256": "81169d5ead8be1513cafa9a2ef31b9e829155f5f0b07815e5bd187659de27c3b"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\_雑談s.gal",
+   "bytes": 1811,
+   "sha256": "5a654ab6f1154e5325c73872de3cafc7e668ede9488569cec4dbe972b081b5e5"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\スクロール速度.gal",
+   "bytes": 2670,
+   "sha256": "08c25e624b5e55c13637d72314ea1c47fc751f5b2c66ea995175f6fd1e64d8b2"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\スクロール速度s.gal",
+   "bytes": 3112,
+   "sha256": "af6979a1179a23a78b7b82ea05c50ad77b83f22af432b66786f656fbb170d986"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\セーブ.gal",
+   "bytes": 1826,
+   "sha256": "e5db3897a7ed1bbfed419015094442b85745dc71e34aaea2b43be15c4ba688d4"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\セーブs.gal",
+   "bytes": 1749,
+   "sha256": "3571b20f2ee85ea66d769e116268822f37dedf9d906a17e5e243b3bac6497b56"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\タイトルいいえボタンs.gal",
+   "bytes": 1348,
+   "sha256": "b3c02077cc1fb86526c0d830e86616b319585fb149a8e72cc4df9d01caed2db0"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\タイトルはいボタンs.gal",
+   "bytes": 1310,
+   "sha256": "c03336f2db56f0fa61073dc2586c20d0ea26eaeb3fd2a09d50ba83eba8c83675"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\タイトルへ.gal",
+   "bytes": 2705,
+   "sha256": "209289ed8ae4dd6a3088f4558e035e20c4ad3ad2be947862a2970537b40a3516"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\タイトルへs.gal",
+   "bytes": 2603,
+   "sha256": "68ad8bb20456d3be69b1ba5cce3a79337be2d98bfdb96dda15fc992c7d551616"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\チュートリアル.gal",
+   "bytes": 1922,
+   "sha256": "60eaf9390d66dc05f249910d4726c04473199de54a2308d304c34e58bd78bae4"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\チュートリアルs.gal",
+   "bytes": 1852,
+   "sha256": "6b09976727288b4553c7faa7619b9af674c88059c32a7a65cbc6a4e3ca71d85f"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\ドキュメント.gal",
+   "bytes": 1508,
+   "sha256": "de88f0c0dff47b94c9d16a96e9ca9a3a5d6b6d93367f4d9eaec027b68ec498d6"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\ドキュメントs.gal",
+   "bytes": 1437,
+   "sha256": "6faf412cf2a0bd19afedca8b33cd116ff5a2a5af633671c6d92c36d4208a2193"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\ミニマップ.gal",
+   "bytes": 1669,
+   "sha256": "4051176469239e50478197f25b676c0837ea5856d6e100e5bd888ede434abe34"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\ミニマップs.gal",
+   "bytes": 1769,
+   "sha256": "8ca94f93855fed679a854897a8f35d608feffec58e68abf0996d8cc5af4f446c"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\メモ.gal",
+   "bytes": 1553,
+   "sha256": "d036cf03f3b249d3b2ca4e878404fed50b76427288abf43767c619b20474f2b6"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\メモs.gal",
+   "bytes": 1492,
+   "sha256": "153bd0705e7828f0f9dbf388327817adda05dc2b36c588d8ac2a6c40219d587b"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\リファレンス.gal",
+   "bytes": 1691,
+   "sha256": "89fa9455a009209961f8cbc4e15f731f58da7808d7cca2dbc696e1b41a1c9bd5"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\リファレンスs.gal",
+   "bytes": 1622,
+   "sha256": "2bb5b53d158bf2001fc2b35f29358cebd11e60352297f967a01fd528a3b56318"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\ワード.gal",
+   "bytes": 1484,
+   "sha256": "7ad9ebc6c4a8b0180f4a8d7cbfe9bdd9ff8e345ef31c0abc3a1450f395a62880"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\ワード\\ギャラリー.gal",
+   "bytes": 17635,
+   "sha256": "7f396646c317db5190db4e5e9018a677ff8754f9611e1b4df119108176a7cf37"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\ワード\\ギャラリータイトル.gal",
+   "bytes": 3252,
+   "sha256": "f2264644f41b2da6e12b19ab206b7a0082e6763b4739075cb6a380966aa48c62"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\ワード\\事件.gal",
+   "bytes": 16188,
+   "sha256": "0e6e55458ad071de7f96711e98fc6a1cff4d0bf73882c5bf9ea923ab5503c925"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\ワード\\場所.gal",
+   "bytes": 14133,
+   "sha256": "0fbc9c7682e712c72923a65827ca29a52954dcf91fd998838904ded282acc8cb"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\ワード\\楽曲紹介.gal",
+   "bytes": 23419,
+   "sha256": "ef55b8afe11e699b9a84b6fdb5f2da62cd6fd2023d70353e06974fb1d01e6373"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\ワード\\物.gal",
+   "bytes": 22177,
+   "sha256": "e494b270b37e8a048a254668fe46688b2aef6d592ece18fa280fddbe8e948769"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\ワードs.gal",
+   "bytes": 1395,
+   "sha256": "041ab1e7a1400f1dad031899dd12b364999e00492026506265389f31ae4b9f31"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\人物タブ.gal",
+   "bytes": 1598,
+   "sha256": "ca71908287223a6cf954eb9a4c20249ef9a5fcb66bf9e478530d233d5756aefc"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\人物タブs.gal",
+   "bytes": 1528,
+   "sha256": "6989eb31e91ebbb56daf26af6438d78553a376965d011d497ecc19cfe98745a9"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\出来事タブ.gal",
+   "bytes": 1423,
+   "sha256": "143d94ded433d89bcb70eab41112ff1676ad85b1f4c5e81d2185a9bb8822f2a9"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\出来事タブs.gal",
+   "bytes": 1395,
+   "sha256": "0636a8bdffbb909649ad3dc466f27749236701e144f549fd736d60e224218b0d"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\名前変更.gal",
+   "bytes": 1573,
+   "sha256": "5b5fd3f1830bfb3029a90ad0d11f586214c06ac54c3a7ee2bee33ef19475183f"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\名前変更s.gal",
+   "bytes": 1519,
+   "sha256": "9b481ad29d4db2aa3ddae64cb2e561f3fc568cf86a8957514b75fcdf866f0138"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\現在の編のみ.gal",
+   "bytes": 2407,
+   "sha256": "7b3eeb80dd8ee861ccdec640d61fdae5a7b82318ca305e4ca849491bd130f341"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\現在の編のみs.gal",
+   "bytes": 2784,
+   "sha256": "f0f4ba5d6ad84a57b42499760677046321edcfbdc6eb86a1975e2a1d78e279c2"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\用語タブ.gal",
+   "bytes": 1421,
+   "sha256": "40aeed0274f4316876ea42b876525537ee1b3df193e449c97fba98f057c2cbcc"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\用語タブs.gal",
+   "bytes": 1376,
+   "sha256": "b2a3bdae2c48aa5326bab3d41047bc17cd99af899b8089b4aa30a0fb93cf82b1"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\閉じる.gal",
+   "bytes": 1475,
+   "sha256": "459e4804cc0c9b5b9914989944a15b9695def3a4da6be80941eb1dbf0b9cdb83"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\閉じるs.gal",
+   "bytes": 1415,
+   "sha256": "c82f4cb065bf55727c29a6f0960169e6b29464b83d58cf0fffc468d30a38dfd9"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\雑談.gal",
+   "bytes": 1838,
+   "sha256": "923c8485945603cf6eb2219ad914859ff4c01aa1a6f9f309b99553f5c4329e79"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\雑談\\古い話題.gal",
+   "bytes": 1892,
+   "sha256": "f90ae660328caae83b141b3c7048432d48d8ad4d7f79ef6d3d6a0d38b2c5584b"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\雑談\\新しい話題.gal",
+   "bytes": 2309,
+   "sha256": "65ef1ec37d3c83e98fc3786e325efab83c1e79cbb3f61ff9c6822ddc89ddf4dc"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\雑談\\話題追加.gal",
+   "bytes": 3410,
+   "sha256": "9077182c540c5e29a9e4a694dde60dd647a618d1f274f74ee51bf9e0adbab4e0"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\雑談\\雑談を終える.gal",
+   "bytes": 2804,
+   "sha256": "aa0473d87a665aa8125a915e4c8cc6092ee56f441ff00a0d9c57fb7fb76ba03d"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\雑談\\雑談タイトル.gal",
+   "bytes": 5519,
+   "sha256": "fa79915a9c60e262a3ecfdaa73ac4ef34ed900afd75f50f86e5201adb157389b"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\雑談\\雑談タイトル2.gal",
+   "bytes": 4305,
+   "sha256": "fc3fa4937ef68ef869d603da7d6e0407fcc2a91934d14ba141e9a1bed684b2c2"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\雑談s.gal",
+   "bytes": 1790,
+   "sha256": "49327021b2b43f668c7673159910caa3e26edea12285f0c39abd1cf85b1c72f6"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\音量調整.gal",
+   "bytes": 1299,
+   "sha256": "7115d5a153d71b61a873996be2d422dcfd8c6dcfca31d69b75d9b135c3b081b3"
+  },
+  {
+   "name": "グラフィック\\メニュー\\右クリック\\音量調整s.gal",
+   "bytes": 1246,
+   "sha256": "515bf766ac8f55aec2a5c308f031360b921fbd361fed85c0f8583eb171368aec"
+  },
+  {
+   "name": "グラフィック\\メニュー\\各種設定.gal",
+   "bytes": 8026,
+   "sha256": "7e38d39ba30a1f3a418f4e7127ef8a993f66f296ab7759a12afce0aea294f058"
+  },
+  {
+   "name": "グラフィック\\メニュー\\各種設定オン.gal",
+   "bytes": 12278,
+   "sha256": "71d52c34b19f28c3e878e693a214166b6b14c802036de956236bd256c06cee3c"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\rタイトル.gal",
+   "bytes": 4745,
+   "sha256": "b499f7b8420947473d276169ff0997877683737d7914d10c9ef5990a18ed897c"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\rタイトルr.gal",
+   "bytes": 3560,
+   "sha256": "c1281737cd258004f6145531387a64ee6ef7e1bf4fe12a99bf243528cf404242"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\r詳しく見る.gal",
+   "bytes": 2882,
+   "sha256": "40613b2484fa4922b480b808d8972a27279d34d193ace6a27a9aa552737423c9"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\フィルター\\fNew.gal",
+   "bytes": 1681,
+   "sha256": "3801268d5e07516b80251b9a08627b8100c0b475288dfaca3b8902eb6bc4ddec"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\フィルター\\fNews.gal",
+   "bytes": 1924,
+   "sha256": "0e6dac631c8b95d47c3b68c4e59119eab7d6645e3d12c321e1af24c72a4edfff"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\フィルター\\fすべて.gal",
+   "bytes": 1407,
+   "sha256": "2ea9c8fd85f1916f5cef403f2c741e7558758bd30ea184db221840dcb31d60e3"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\フィルター\\fすべてs.gal",
+   "bytes": 1619,
+   "sha256": "cb825a960a7ec6a927f584a2f427daa4815fee8a8963f4ead2e6fb6b826f0f23"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\フィルター\\fその他.gal",
+   "bytes": 1382,
+   "sha256": "a646c370ec6554fd6304c6e02b6d9096ac268b034a19a0d30dc866c7f236e1ca"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\フィルター\\fその他s.gal",
+   "bytes": 1677,
+   "sha256": "c6fcf5d91d1a8feefd2983156d4dea73dfd685939c79357e0adcb6230295260d"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\フィルター\\fオブジェクト.gal",
+   "bytes": 1598,
+   "sha256": "5daa52ac2abc8c3f2b81d3c2d0ac1fcdf27fb3d949185c33ccbe235754e7584d"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\フィルター\\fオブジェクトs.gal",
+   "bytes": 1697,
+   "sha256": "58bfbc3acea05946087c71fd6f500d1fd074b0c8fd12215db3be31d920c8930c"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\フィルター\\fシナリオ.gal",
+   "bytes": 1412,
+   "sha256": "3dd8cb3c8091a6d386d085a2abcd36851daa96b09fb25656c9331687b2cf95bd"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\フィルター\\fシナリオs.gal",
+   "bytes": 1568,
+   "sha256": "6f51104d5edf0cfd9d87aa4838cb4dad34c8ccf5877d18b9e2a3a694dd209653"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\フィルター\\f書簡.gal",
+   "bytes": 1423,
+   "sha256": "a72d6ad8fb5e5964a40b625f19365aefa440ed7339556714e5d59f8c21a25af9"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\フィルター\\f書簡s.gal",
+   "bytes": 1621,
+   "sha256": "0232b262682da1369a117072f706d62272dfcd1500fed40dd084e3ed1bb8fc84"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\フィルター\\f読了.gal",
+   "bytes": 1447,
+   "sha256": "d795b9b5b3fdb74c05847349f9a5ec74ee8373181adff4f3a36af8d960fcc947"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\フィルター\\f読了s.gal",
+   "bytes": 1630,
+   "sha256": "029c9cc443bd0b0709786e04f4f52e25edf5287611a920f22ee1b0d6d9f6c931"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\フィルター\\フィルター.gal",
+   "bytes": 1969,
+   "sha256": "8213b6c28856c32c626c2f7c5ab1c108bb0c2943460c91da4386fb58c51fbc96"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンスサムネ\\rr108.gal",
+   "bytes": 3788,
+   "sha256": "b1e00f25331f114a1d22300c164a45692775caa6934fbb69f111c3dfa6bedb93"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンスサムネ\\rr109.gal",
+   "bytes": 3968,
+   "sha256": "94176fa6ad5f5bc28f698d5c7a3e3b09a406589966941e3cd18808733f1267a7"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンスサムネ\\rr119.gal",
+   "bytes": 2224,
+   "sha256": "1159c37816dd0eaa1f84f301a099ce45958ba6cd6f38882f64b030016983b5b6"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンスサムネ\\rr13.gal",
+   "bytes": 1728,
+   "sha256": "8bf5b1b36e67ecf123e4e7a644b3e3479b25d50563b17fd0c2785ef9fc06b2db"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンスサムネ\\rr141.gal",
+   "bytes": 3216,
+   "sha256": "f38275fb313691bc4e6afb7dc74089db2ff43517521b7e9f2394e8e0585ce151"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンスサムネ\\rr152.gal",
+   "bytes": 1615,
+   "sha256": "e5c7166c79f0399e89f67cc0de2c99f5b035762bf9957ac236080187171c743c"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンスサムネ\\rr184.gal",
+   "bytes": 1146,
+   "sha256": "94c5122028f03263e22ee77b7c3c5a3dd3239d668f3e8315e6619fb83c7ca3ef"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンスサムネ\\rr2.gal",
+   "bytes": 3502,
+   "sha256": "edee48a49ddeba2769c993df48bbc1decf85d2e8dc388fca8ebdf4098d62ae71"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンスサムネ\\rr240.gal",
+   "bytes": 1553,
+   "sha256": "236c08b21b36781abc3cd2450a5f1f90c1eeb31f936d2502ca6d9ecb740d9260"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンスサムネ\\rr27.gal",
+   "bytes": 1733,
+   "sha256": "df1e4733fa60f821473f04373dc3e5cbe696d4c016464df25a37ccae68da55c5"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンスサムネ\\rr3.gal",
+   "bytes": 2963,
+   "sha256": "2a994d23e730e9bea26fd7e7234b1176ab69cc759dfe51a217b42e33a9803cb3"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンスサムネ\\rr32.gal",
+   "bytes": 2022,
+   "sha256": "9b6b77b629933f763703ddb75292c16bee73cc0a68932859f4b81343d5490f53"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンスサムネ\\rr34.gal",
+   "bytes": 3543,
+   "sha256": "edc94d58a7ead946600252da7626dc767e78ec3eea777c103072e1f3263d6601"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンスサムネ\\rr4.gal",
+   "bytes": 1337,
+   "sha256": "09ccc4bcdbdc75b12e544bb431569f806d0a598f7bce5394cbabbe77508785b7"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンスサムネ\\rr40.gal",
+   "bytes": 1913,
+   "sha256": "9480dc1438c5674d17c561997d5334ccc347604ce77d78b5dde6de2d8b0db893"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンスサムネ\\rr42.gal",
+   "bytes": 3163,
+   "sha256": "0d855a43f9cccc36c2cd4598d5591a68c9c985dbc760aa74dc0df01768a2437c"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンスサムネ\\rr48.gal",
+   "bytes": 2641,
+   "sha256": "f74bd537ad42793c5abff7bb51ea01dd4015a5fb25abb2ff035659b58ed4af57"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンスサムネ\\rr50.gal",
+   "bytes": 876,
+   "sha256": "6fdb821485ee6e2ea069dbac1496e929f90fe4a37b9ddaffa5a339c80e44ec17"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンスサムネ\\rr54.gal",
+   "bytes": 1337,
+   "sha256": "9588df7e60f7a9451c1351fa6c4889a986f9939d6140c01396d64dda153b3482"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンスサムネ\\rr65.gal",
+   "bytes": 3017,
+   "sha256": "15028e60ebf9512cbdb7646c6297b439079d7a5fcf305d32606548bbc9aa8bdd"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンスサムネ\\rr66.gal",
+   "bytes": 2953,
+   "sha256": "7a1cd314c27ba76c426496b4b52270d5b6c97956e5eca5b80488c742dd829ec0"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンスサムネ\\rr67.gal",
+   "bytes": 1479,
+   "sha256": "8d02d93d8a610f4554bfc4a27731c0200492a7797b2b7e9355c8cdd4140298ff"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンスサムネ\\rr70.gal",
+   "bytes": 3694,
+   "sha256": "343a9cadeffeb1c4443e0a976ddc5600263be00867681c60459e29700c37db3c"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンスサムネ\\rr71.gal",
+   "bytes": 1710,
+   "sha256": "ffab63d25e9f44bd659d4a64e8f9cf8c01edb7c4625a08d33c5772ba27c8a862"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンスサムネ\\rr81.gal",
+   "bytes": 1318,
+   "sha256": "da2d2b49f3ad133a31bc01d7871b4a65ceb65df8a257d9b84486054d5973346d"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンスサムネ\\rr90.gal",
+   "bytes": 1051,
+   "sha256": "f62fb78e0940a20ccba25089d2fecfabc2e5e4f9277830cd870d4513cf256452"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンスサムネ\\rr91.gal",
+   "bytes": 3957,
+   "sha256": "fa532d5fbdafd51d17c9f9b37c7328b706b515cf44a70ac42beaf3c11e58df1b"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンスサムネ\\rr93.gal",
+   "bytes": 4654,
+   "sha256": "3dbb4449de264cfba55925d96b4e894b19a55b251cef73a80c9b77c885d4b746"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンスサムネ\\rr94.gal",
+   "bytes": 4360,
+   "sha256": "8380d3d7c2648a7b9e3b596eb25459af619f48c9da32d2a30a2d967cd1a02fcd"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンスサムネ\\rr95.gal",
+   "bytes": 1067,
+   "sha256": "480802ee7fc9f72a4d43623cba49d7320076e02fd5d921ca6c2131a1f980ba5d"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンスサムネ\\rr96.gal",
+   "bytes": 3253,
+   "sha256": "fde25527ac973d9b64acb839c5d0730a5bc4e8d925e947bdf3853201a1ac8fb6"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンス概要\\rr108.gal",
+   "bytes": 69697,
+   "sha256": "b36f8746d01be6a3be44b883b1c4ecfe477f8bf7af8cf7ef86b55784b7b07da2"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンス概要\\rr109.gal",
+   "bytes": 74021,
+   "sha256": "3993ed9aa4a4ec35fd5fea6f9e2af7796d2f7d1bc8d0681c343262cd20e3c981"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンス概要\\rr119.gal",
+   "bytes": 30899,
+   "sha256": "146f063bd98a902d5f200690e3e955d5a4f629f46fd60292caa643248688bfca"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンス概要\\rr13.gal",
+   "bytes": 30167,
+   "sha256": "05a86acadaf7d9ee54cf05bbc640f85354c1e1a14b642c48e3f6d5025b29b9e2"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンス概要\\rr141.gal",
+   "bytes": 63370,
+   "sha256": "caf28c99f74eee367797833748c7f6cf34b7e62eddbc00c327036a1a6ab50430"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンス概要\\rr152.gal",
+   "bytes": 15643,
+   "sha256": "7ab3ecf76d6bbf71ebdf58ed65c9797c1896068119574ee5068510ba43f3fdac"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンス概要\\rr184.gal",
+   "bytes": 13302,
+   "sha256": "fafd5396e10a69cb167dc97fb78f509fd2c67c1b29d35b6e7e3d18f4c3874fd6"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンス概要\\rr2.gal",
+   "bytes": 48652,
+   "sha256": "ab80c839af5acae62d78e4f44923fa7b48d3b232884e0605aa03cc554b7cecb7"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンス概要\\rr240.gal",
+   "bytes": 25940,
+   "sha256": "0961fd776461b5a69dac358e036252dfe33a4f5d6b79728f4db04ca8bc635819"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンス概要\\rr27.gal",
+   "bytes": 30439,
+   "sha256": "e626034425504e212bd6bb56f75a4b0be5c83f47fbf7fb9d8f78204c5f6385f4"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンス概要\\rr3.gal",
+   "bytes": 36867,
+   "sha256": "cde0d965ddc896458ebbc3581c18eb161b4c21535d34874cb3237093464dcf64"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンス概要\\rr32.gal",
+   "bytes": 23570,
+   "sha256": "a4d1809eca16ce06103bb767d0f9a979194356ba38c3adb4fad67eb559f4613e"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンス概要\\rr34.gal",
+   "bytes": 60965,
+   "sha256": "6d1567e86611ab851b0a9d70b097fa777b2976ac5a4071ccb19b28cf9de44376"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンス概要\\rr4.gal",
+   "bytes": 15305,
+   "sha256": "b9b1320f7b9ec33d5776145b25011d9057e95091a775ec21b77ba0e83b740ed5"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンス概要\\rr40.gal",
+   "bytes": 28939,
+   "sha256": "391e371f588c4808294d7196dee59083d8f6ceb15b00a5a75b1b7f9e577fb287"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンス概要\\rr42.gal",
+   "bytes": 54017,
+   "sha256": "02d52b4e72bb0f093bf67cc7dcdda8f529817e8bad3fdb0eb9adf6c4ff907c14"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンス概要\\rr48.gal",
+   "bytes": 41271,
+   "sha256": "637754f1e6d90efc90ab127d7878c8bb2b3764d1a2c79a46ea410cd5fbdbd67a"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンス概要\\rr50.gal",
+   "bytes": 9016,
+   "sha256": "2ee99e7f5d162dbad798848a6bb0dd69bed9615212c3e059d040b87e61b61af1"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンス概要\\rr54.gal",
+   "bytes": 19301,
+   "sha256": "433c85f8ffefb01d49c1b4352e54387e03f4d59cd14998f4ee8d19228dc7e5b2"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンス概要\\rr65.gal",
+   "bytes": 33648,
+   "sha256": "127a474966b6d9f56714f23c57a2363a617b3b165399f05aa1f57197f1cefd43"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンス概要\\rr66.gal",
+   "bytes": 20769,
+   "sha256": "97481a8a9db7fabe95761f6c8b3a2c03314eecea2e2ac274c28bec18de9a9eda"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンス概要\\rr67.gal",
+   "bytes": 25596,
+   "sha256": "7577975146587a066187d9120506fab820844e2f772a1532a53d6886176d17f1"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンス概要\\rr70.gal",
+   "bytes": 53925,
+   "sha256": "beb0d48d4a35686fe091a4220442b501609da4f6ae8861199378005ea38487e9"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンス概要\\rr71.gal",
+   "bytes": 28616,
+   "sha256": "30dcdf9340e701b24d2ef3234e37cf9347a20c684d8da1ef586dc574eeaf6734"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンス概要\\rr81.gal",
+   "bytes": 14520,
+   "sha256": "c7b31dad2f413585253cede04632ff65fd440a21a9cfd4e9e53eadb2a42c40df"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンス概要\\rr90.gal",
+   "bytes": 13315,
+   "sha256": "d7bfe7eefb6f4f5b7a4f3335526d985abcb66437344a2a1030352b90ce3033fa"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンス概要\\rr91.gal",
+   "bytes": 64550,
+   "sha256": "b56582319b1dad72a66227277b6ca5b81c6eacc863d31be0f13eee7e70bbf69a"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンス概要\\rr93.gal",
+   "bytes": 85380,
+   "sha256": "6d413a3cb66d11c3ccfbe60bddec56945f3feceaf16d066e704b9eff0736759d"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンス概要\\rr94.gal",
+   "bytes": 87434,
+   "sha256": "9a4e5368939c5e01f77a37aedc47520921a166c4e3dac42cc49b2ed52b24a235"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンス概要\\rr95.gal",
+   "bytes": 9331,
+   "sha256": "6fb52add9ea482cfb3d3fea4e373b13ba061724362030a95792e40980704c1cc"
+  },
+  {
+   "name": "グラフィック\\リファレンス\\リファレンス概要\\rr96.gal",
+   "bytes": 37823,
+   "sha256": "0c72d09f5290bf57e12420cca20d46c6ad3bc32160e3350a429a880d93338b9e"
+  },
+  {
+   "name": "データベース\\101.tsv",
+   "bytes": 5222,
+   "sha256": "d88c72ff4feb9391bed4da7a82d87d649b154ce103c1fea89fe441d5f2110c8e"
+  },
+  {
+   "name": "データベース\\104.tsv",
+   "bytes": 5954,
+   "sha256": "b14eadad74831f9cd1e9d5c77030d954daadde16dbea5d2ba38edd58d4ae2c2e"
+  },
+  {
+   "name": "データベース\\113.tsv",
+   "bytes": 6161,
+   "sha256": "674cf6b96a7982a1f87fdffa19bf00b601cbd7111f7e863ed38b9957968e08ed"
+  },
+  {
+   "name": "データベース\\113分岐.tsv",
+   "bytes": 5473,
+   "sha256": "e69cdf42dc3481fabb4979c2fcc9090f94db947307a1c84811b8213e5678c466"
+  },
+  {
+   "name": "データベース\\116.tsv",
+   "bytes": 10677,
+   "sha256": "10fad9ddb3094be6fdfe97eb4a7f4d6d054f5d3800489c9eed70deaa8094ee0c"
+  },
+  {
+   "name": "データベース\\119.tsv",
+   "bytes": 5787,
+   "sha256": "12f7c80475da89acfe63d10b2cb667156bcb4b54c8c9c00554e288782e543d6b"
+  },
+  {
+   "name": "データベース\\119分岐.tsv",
+   "bytes": 7102,
+   "sha256": "fd52930c786da8081b4c139a130526ce00ed1eae84a65e388f243a21f2c4738d"
+  },
+  {
+   "name": "データベース\\129.tsv",
+   "bytes": 4460,
+   "sha256": "01dfb99fb93ed06da3873f64ee48f8ee8d7c120b9c7745782f15d1f28eae74a7"
+  },
+  {
+   "name": "データベース\\131.tsv",
+   "bytes": 4425,
+   "sha256": "9c23520dce1761924df7262a318c253d9d1872dd9063b1d9c5f7a5ec42e9513e"
+  },
+  {
+   "name": "データベース\\137.tsv",
+   "bytes": 4593,
+   "sha256": "1e8f082a10d6d7652589c58e278c0cb351282f614dd5d0ccbe74f4f0d9ef554f"
+  },
+  {
+   "name": "データベース\\140.tsv",
+   "bytes": 4028,
+   "sha256": "d59044926c6f1fec9b45cff937521608b79e548697e6628634eba0dada15536c"
+  },
+  {
+   "name": "データベース\\140分岐.tsv",
+   "bytes": 4626,
+   "sha256": "8c9ff460864727389e50f86f0eef636457f3f6ae1139c3ac7708b215030d16a5"
+  },
+  {
+   "name": "データベース\\141.tsv",
+   "bytes": 8061,
+   "sha256": "282cd361b3614ef711aaf999039c90ea3a79f45f4505ed9d8a71108e03b160e7"
+  },
+  {
+   "name": "データベース\\143.tsv",
+   "bytes": 9961,
+   "sha256": "bb46b377c8f3c7cdd8c641d1c088219957e6aa2c5b7506d476e65a964bac09b2"
+  },
+  {
+   "name": "データベース\\149.tsv",
+   "bytes": 9587,
+   "sha256": "ee6abbbb29b51fd395a8ee64f133608b1bb6876575de7f8022e0907934e3da41"
+  },
+  {
+   "name": "データベース\\151.tsv",
+   "bytes": 11288,
+   "sha256": "391893042d051ac5b9918b1af52c0ea79e197684df5c4811b0bc5e9e31673d6f"
+  },
+  {
+   "name": "データベース\\153.tsv",
+   "bytes": 6004,
+   "sha256": "a9e26a595be408dd35ed23548be48d4824197699e1140e41eca712a873d1daa6"
+  },
+  {
+   "name": "データベース\\154.tsv",
+   "bytes": 2625,
+   "sha256": "22fca80963f49be55df4d52dfa12ae77f97b897eb7cdd45428d613506e913740"
+  },
+  {
+   "name": "データベース\\154分岐.tsv",
+   "bytes": 2994,
+   "sha256": "1a39c46dbac5894bbea7825a46667c43a40fdb110464888919514aad4f9fc800"
+  },
+  {
+   "name": "データベース\\156.tsv",
+   "bytes": 8877,
+   "sha256": "87ff12b6785deedc9321833bc3341a7ab0152601b4ff71438ba7dffb33a03aff"
+  },
+  {
+   "name": "データベース\\157.tsv",
+   "bytes": 3843,
+   "sha256": "7596e9812916110aa6e77fa7b345524959ef28f9045e3a78772b2a23e53aa099"
+  },
+  {
+   "name": "データベース\\158.tsv",
+   "bytes": 3352,
+   "sha256": "ee3f0ffabbce573664616a58de305650aa22abf4f06974218f44793d99a11fa7"
+  },
+  {
+   "name": "データベース\\160.tsv",
+   "bytes": 5147,
+   "sha256": "f33bb68d92e480bfd8dd6e0bf2a5f2bf0c9b1852b164f56ea4b31ca68dd8c87e"
+  },
+  {
+   "name": "データベース\\160分岐.tsv",
+   "bytes": 5274,
+   "sha256": "0fd4872f695a64082adc7817e682d17161da82373fd4a0036aee634c30887d26"
+  },
+  {
+   "name": "データベース\\163.tsv",
+   "bytes": 5518,
+   "sha256": "069f39662ff2caae12545111a6c0ff5df420c44a21d81782cbbc2e330c0ec5ae"
+  },
+  {
+   "name": "データベース\\164.tsv",
+   "bytes": 3802,
+   "sha256": "7cb60e6f5c1947760111be2332ddbcbd0b21f344138ca66d03314e8360cabede"
+  },
+  {
+   "name": "データベース\\168.tsv",
+   "bytes": 3625,
+   "sha256": "6eeefd2a5ed3dce8341fb8b3b530e0b6b4aff8b82d0762cedb27e60595e75757"
+  },
+  {
+   "name": "データベース\\169.tsv",
+   "bytes": 4863,
+   "sha256": "a07a586604559a272590f9bc4c82337a4eca7830a54ea75ad4248ad374f151db"
+  },
+  {
+   "name": "データベース\\171.tsv",
+   "bytes": 9546,
+   "sha256": "385a6ab6dbd1f5f9ecf322442f3b5f8539c5541ef3d7068eb23caf039a49f4de"
+  },
+  {
+   "name": "データベース\\172.tsv",
+   "bytes": 6922,
+   "sha256": "b0533f1db82588683b5b96d7600c0b247fe2ad16fec1c0698a094b0170c26b8f"
+  },
+  {
+   "name": "データベース\\173.tsv",
+   "bytes": 5566,
+   "sha256": "cc9a6dedb3871cda5794659cdb6a52cb6c66c8ce1968b3a4ffc1810eaf194c89"
+  },
+  {
+   "name": "データベース\\177.tsv",
+   "bytes": 3364,
+   "sha256": "152550b7f15c6833d0aa1fc314a7eadbf205e157713d4a04bb49036c38b99abb"
+  },
+  {
+   "name": "データベース\\195.tsv",
+   "bytes": 2814,
+   "sha256": "075f6bf80621247ff3ee7a6545bde4badbf1e9c45300d8769bd78a7f3b251966"
+  },
+  {
+   "name": "データベース\\203.tsv",
+   "bytes": 1852,
+   "sha256": "8b4b08ac733297c6e623c941f6b151b985c8aa0884559e6fd1ce085748e1cdf9"
+  },
+  {
+   "name": "データベース\\204.tsv",
+   "bytes": 5300,
+   "sha256": "38fb1f840d010cf12f76a76eb1cf19b25a50afa0c488569057c0bbbd999bf66e"
+  },
+  {
+   "name": "データベース\\306.tsv",
+   "bytes": 2491,
+   "sha256": "462b1d73b26880cd63cf47b44f9234f4f209e56417309fd1ec4eab58af88aa97"
+  },
+  {
+   "name": "データベース\\85.tsv",
+   "bytes": 7846,
+   "sha256": "f388fef6f1dc34bfeeaab942af59afc98b13170ec5058b6705fb60fe9f547aa5"
+  },
+  {
+   "name": "データベース\\_解禁テーブル.tsv",
+   "bytes": 1217,
+   "sha256": "37a4daf716bcad2eb9bc013b628b709ceaa71c4e85ec4ae3ac3a7dbaaabb2149"
+  },
+  {
+   "name": "データベース\\あらすじ.tsv",
+   "bytes": 61740,
+   "sha256": "cd6c879249d63ddd994dd823b891e9023be4d67fccaa03071845be0e9529f3b6"
+  },
+  {
+   "name": "データベース\\アバドーン・アバター.tsv",
+   "bytes": 2115,
+   "sha256": "f4450cc043b1c54d9a97f180fb506299dc209402b3f44a07ac835e7af582b159"
+  },
+  {
+   "name": "データベース\\アヴォレ・デュ・マ・ムリュエ.tsv",
+   "bytes": 698,
+   "sha256": "2c92bdb84267e8d589fa320ad19eb61b85f73bdf0e13e8da4a04cfa67819dcd2"
+  },
+  {
+   "name": "データベース\\アヴォレ・デュ・ム・モーメン.tsv",
+   "bytes": 1007,
+   "sha256": "4707caf53d8fc8ee663f419cc4a0eda7fd9bd3bcc16720d38d828a1b9b870a47"
+  },
+  {
+   "name": "データベース\\ギャラリー.tsv",
+   "bytes": 3758,
+   "sha256": "8e73578b34c879070000765ebb4c70b1d11ebb73414e6251a93ba678d93d442a"
+  },
+  {
+   "name": "データベース\\システムテキスト.tsv",
+   "bytes": 5801,
+   "sha256": "0029a88358332b2598f2c4761ccd6d232be4d4acad1432ed0b797f4ca2ec678b"
+  },
+  {
+   "name": "データベース\\シナリオデータベース.tsv",
+   "bytes": 47008,
+   "sha256": "9da511c873c9edfd018a670eec540fef7523a0903c5f8f44faae2df1e46ac90e"
+  },
+  {
+   "name": "データベース\\ジュークボックス.tsv",
+   "bytes": 11505,
+   "sha256": "81733127fca2c6a35bd107637aebd65b031498d68dd0797cefa2c7e4eb9128b8"
+  },
+  {
+   "name": "データベース\\チュートリアル.tsv",
+   "bytes": 10173,
+   "sha256": "924c4a53608ff591b3abbab825f1976b007fea846e0b652fdb48738137869e3d"
+  },
+  {
+   "name": "データベース\\パス.tsv",
+   "bytes": 465,
+   "sha256": "3c991dbf17c24cd84a499bec057fb7a52bff1e6d2de2d4bf0df2b5187eccc5de"
+  },
+  {
+   "name": "データベース\\リファレンスターゲット.tsv",
+   "bytes": 53027,
+   "sha256": "86e6f314bfbea625fc922ef299a87a3c69c21a0ab5bee2519c4c12a6ef60e39e"
+  },
+  {
+   "name": "データベース\\リファレンスデータベース.tsv",
+   "bytes": 75554,
+   "sha256": "71da90e209f1ba8a07967e8157168042a1a0f81b9098be88c46633749857dce9"
+  },
+  {
+   "name": "データベース\\リファレンスヘルプ.tsv",
+   "bytes": 7635,
+   "sha256": "04bc3ffd35ff6f12468dc1bcdd2e8b5796961146378e9d328cc44b267209ba64"
+  },
+  {
+   "name": "データベース\\リファレンスレポート.tsv",
+   "bytes": 4388,
+   "sha256": "e428af8c257ead5ee6af669fd5f60b72d0edd4ceae96830e83ea93161e25fc8f"
+  },
+  {
+   "name": "データベース\\リンク.tsv",
+   "bytes": 30284,
+   "sha256": "4f9e921214eb24eda61c6cb4c7a1ea9a9108a4eda38b13c576db443fc6a333cb"
+  },
+  {
+   "name": "データベース\\ルート概要.tsv",
+   "bytes": 8674,
+   "sha256": "5630ba5067d80dce7290b9e5068c03929b3c13ab07dca77826eb3a2e49d0198f"
+  },
+  {
+   "name": "データベース\\事典人物.tsv",
+   "bytes": 38734,
+   "sha256": "613f3791eed83bc7faa12bbc3acbbb6fc0dadc5c67937fd2d0a3254bdd4201ef"
+  },
+  {
+   "name": "データベース\\事典出来事.tsv",
+   "bytes": 44238,
+   "sha256": "ba781a737b64c404a5639b25310881a229d86fc05375a2e9db33fc2aa0988c84"
+  },
+  {
+   "name": "データベース\\事典場所.tsv",
+   "bytes": 61487,
+   "sha256": "26c9cd331919425de023eb196194acf3cc64aebd8da61ea1b0f7e2011cf91603"
+  },
+  {
+   "name": "データベース\\事典物 - コピー.tsv",
+   "bytes": 54550,
+   "sha256": "fb2f406eb638b8db33029ab2e707cd2191b741c2b56c64ec6490435c8e41ae17"
+  },
+  {
+   "name": "データベース\\事典物.tsv",
+   "bytes": 55451,
+   "sha256": "14682743f7ab5572df69b318c0d0cc5ffe9af5091816549617f70f5a0f81b9ec"
+  },
+  {
+   "name": "データベース\\五島桃子.tsv",
+   "bytes": 5140,
+   "sha256": "743ad1aa05e2038a0c77ce9372057c13a621a41512d6cf86c53fa6fca4f1dad1"
+  },
+  {
+   "name": "データベース\\五島絵梨奈.tsv",
+   "bytes": 16181,
+   "sha256": "f5a89af105d2ea15fd6458f62939110063d4a2a69a219ed870388bb28422ad2a"
+  },
+  {
+   "name": "データベース\\人物\\アバドーン・アバター.tsv",
+   "bytes": 1583,
+   "sha256": "57e352abaf6699e22009fb36c16681f6a950aeea696e689f753062b28c7f11f4"
+  },
+  {
+   "name": "データベース\\人物\\アヴォレ・デュ・マ・ムリュエ.tsv",
+   "bytes": 541,
+   "sha256": "b1c0b0929fb42e0927673473bdf9bfdfc0ee477e2347b58e8c6073b4e0d8639f"
+  },
+  {
+   "name": "データベース\\人物\\アヴォレ・デュ・ム・モーメン.tsv",
+   "bytes": 753,
+   "sha256": "4983bd8d8e632838974c8ca70e5b063fec129adabd1673a172abd72dc22dc564"
+  },
+  {
+   "name": "データベース\\人物\\五島桃子.tsv",
+   "bytes": 4032,
+   "sha256": "02a5124773dd298a70296b75e5de158d41dbeb5f81ee77bfcfeea47eada87ad4"
+  },
+  {
+   "name": "データベース\\人物\\五島絵梨奈.tsv",
+   "bytes": 12514,
+   "sha256": "df1b2983c2d7ba26e9b2bb964abe5946ac8d1c6b2309ce967b52fdfd94406b6b"
+  },
+  {
+   "name": "データベース\\人物\\以仁王.tsv",
+   "bytes": 871,
+   "sha256": "bf89c9d5e3a80cffd9858794895f18505a52a888af73e885c812722782e2a05f"
+  },
+  {
+   "name": "データベース\\人物\\伊勢大二郎.tsv",
+   "bytes": 3429,
+   "sha256": "2b182e4afdf24c109817104b2c565103737dc373542e382902c19eee40ceef15"
+  },
+  {
+   "name": "データベース\\人物\\内府.tsv",
+   "bytes": 515,
+   "sha256": "eab8a65e9768bd3502bf262431c4efd294979aa20e24b0dd776f1fb9ff40e30c"
+  },
+  {
+   "name": "データベース\\人物\\古郡なつみ.tsv",
+   "bytes": 11567,
+   "sha256": "baa9e68a0be1cdc7cc165613b16d5423fee3ce648a76b7d14360e31834f43ee0"
+  },
+  {
+   "name": "データベース\\人物\\古郡良治.tsv",
+   "bytes": 4521,
+   "sha256": "83d8e51fd61e1bf741eaa6f19553eed9bcb95b286294abed33d35e0797930988"
+  },
+  {
+   "name": "データベース\\人物\\古郡茜.tsv",
+   "bytes": 3880,
+   "sha256": "eb1f75c14c3ada74aea47f24df888133aa553ff6893d4d9f0782ac196a33b8e9"
+  },
+  {
+   "name": "データベース\\人物\\城崎健吾.tsv",
+   "bytes": 1493,
+   "sha256": "b314c7049b8481555208a7771713582848e1b7465ff95ede93e67f501bada0c0"
+  },
+  {
+   "name": "データベース\\人物\\後白河糸織.tsv",
+   "bytes": 467,
+   "sha256": "53d898d05216456c74541c5d0d8f6fd4a91276fc1e2d4c0c4c7e122e4ce200ce"
+  },
+  {
+   "name": "データベース\\人物\\新村エリカ.tsv",
+   "bytes": 4028,
+   "sha256": "73de1501f87d601b3770e0fa35f7e0487eec8cc515ee9f98805d9d8def4bdbeb"
+  },
+  {
+   "name": "データベース\\人物\\新村サクラ.tsv",
+   "bytes": 4650,
+   "sha256": "262f7a0139e381aa0d310b60205210cd95439edc9a2c23400b16430961cc5f86"
+  },
+  {
+   "name": "データベース\\人物\\新村夏菜.tsv",
+   "bytes": 4267,
+   "sha256": "28e52dbbf23fb9ac0d9b3fa171250420060f4fa07d5af32e11ba2235a1b25a4e"
+  },
+  {
+   "name": "データベース\\人物\\新村幸太郎.tsv",
+   "bytes": 4174,
+   "sha256": "197100d1c5534a50b9ae42e5b22aa4a7356613461abb7c9d09b2b6e5176bcee2"
+  },
+  {
+   "name": "データベース\\人物\\新村春花.tsv",
+   "bytes": 8938,
+   "sha256": "853ee00bf0736a431aa6d706277ebe46efdf8067bf34909453751c30afe03158"
+  },
+  {
+   "name": "データベース\\人物\\新村栄一郎.tsv",
+   "bytes": 3539,
+   "sha256": "116a76bab44f6c92381c9b76a1a2b9c35e7b537bd516b3c932a94f2be86e91c4"
+  },
+  {
+   "name": "データベース\\人物\\新村美冬.tsv",
+   "bytes": 8985,
+   "sha256": "fb95586420e14029f855fb0fb9fdb3b9cf556161cdab062bdbbe0fe7feee76a4"
+  },
+  {
+   "name": "データベース\\人物\\新村茅萱.tsv",
+   "bytes": 8287,
+   "sha256": "c9dc11021aa8b339b9012c0092fcb274deb9f327da34fd3572ff42397043a751"
+  },
+  {
+   "name": "データベース\\人物\\源宗綱.tsv",
+   "bytes": 365,
+   "sha256": "be9c06291c5f49375b93156638d6b02cce572d4b6fb13eb50fbea69be4abad2c"
+  },
+  {
+   "name": "データベース\\人物\\糸.tsv",
+   "bytes": 2260,
+   "sha256": "0b0914d135a078a24ffeec26374fccd15f0de7310e97a601ff120bb63697ef4a"
+  },
+  {
+   "name": "データベース\\人物\\足軽.tsv",
+   "bytes": 1062,
+   "sha256": "eacf2653539fb3aceb4b0f017d0c891c440c2aaf51c0df49b26027da0e6e68b9"
+  },
+  {
+   "name": "データベース\\人物名簿.tsv",
+   "bytes": 1448,
+   "sha256": "d1dc151d133a426b8e196bc28dfc5de4fa2c1393bb6a6e8cc34321ad1aa97041"
+  },
+  {
+   "name": "データベース\\以仁王.tsv",
+   "bytes": 1258,
+   "sha256": "c45a26a7d97cebdcfea700db01d2fd740bc3877c9b2d7c52ca2026a334a27b90"
+  },
+  {
+   "name": "データベース\\伊勢大二郎.tsv",
+   "bytes": 4290,
+   "sha256": "5629ec3890e8ce2c982dcf4b7fa9d72d6191ed53464b71f4ed2c04fb5c0235e7"
+  },
+  {
+   "name": "データベース\\内府.tsv",
+   "bytes": 669,
+   "sha256": "9f2395b461b4fed76f08dd15770f28242a640488a94f3001f770f44f08aed39d"
+  },
+  {
+   "name": "データベース\\古郡なつみ.tsv",
+   "bytes": 15308,
+   "sha256": "deffb7d4cd5227d8ed5a72b4bdbdebee6587f222050e33feafaf17fa55ec6769"
+  },
+  {
+   "name": "データベース\\古郡良治.tsv",
+   "bytes": 5891,
+   "sha256": "5afccce9a6efeb5796878887d09705f3b11e36efd23957ca1633038d18ab511e"
+  },
+  {
+   "name": "データベース\\古郡茜.tsv",
+   "bytes": 5055,
+   "sha256": "4c53c37c93f30a741b77c3b27c62c771c923586a356c2bbc8073815f1a97a8c6"
+  },
+  {
+   "name": "データベース\\城崎健吾.tsv",
+   "bytes": 2015,
+   "sha256": "cc94389dd44e7548275c93a17d08251ed44fefe515db108bc42a17cd52684335"
+  },
+  {
+   "name": "データベース\\実況\\101.tsv",
+   "bytes": 4014,
+   "sha256": "5305bdc55bb4b55e79209a18413c05e78468f8dbdfc974e455c6aaecbdf35fbe"
+  },
+  {
+   "name": "データベース\\実況\\104.tsv",
+   "bytes": 4606,
+   "sha256": "a8f2d06f78485c05befd710024be6c246625c3c6feac4fcf1ab99c796ce03a59"
+  },
+  {
+   "name": "データベース\\実況\\113.tsv",
+   "bytes": 4640,
+   "sha256": "95cad9bb1d910b39fb18232757d5d63451f8916d938463cbc995632bb37f0df6"
+  },
+  {
+   "name": "データベース\\実況\\113分岐.tsv",
+   "bytes": 4125,
+   "sha256": "f6b7e22c8f3b0c77e4a6bc0ef7fb25df63d140974392baa87d1643a31c9109b9"
+  },
+  {
+   "name": "データベース\\実況\\116.tsv",
+   "bytes": 8032,
+   "sha256": "6eb435112a61da07673378da4bcb0227e155f1da15997b1cdf0e855552c789ef"
+  },
+  {
+   "name": "データベース\\実況\\119.tsv",
+   "bytes": 4429,
+   "sha256": "7b534f2b8186335fb2b3459af4d6dd38b17f3d4e2e95025deea537e30e4fda59"
+  },
+  {
+   "name": "データベース\\実況\\119分岐.tsv",
+   "bytes": 5454,
+   "sha256": "789d1fac41d99d499a0249d75a270442337848e524e8361445a8ce8c0fc03caa"
+  },
+  {
+   "name": "データベース\\実況\\129.tsv",
+   "bytes": 3369,
+   "sha256": "6d34306c160c529f712ab1929c360f90ee20e8e94394bae501a9c77f0ef0a286"
+  },
+  {
+   "name": "データベース\\実況\\131.tsv",
+   "bytes": 3411,
+   "sha256": "de2dd0e35fab36af48bb4ef715d5e69014780a7aeda38cec35bc5d29a2121ab9"
+  },
+  {
+   "name": "データベース\\実況\\137.tsv",
+   "bytes": 3554,
+   "sha256": "e9c1f54a6e995541756226f26d677ed319c83413bc9b77e85038496ff43ff4b9"
+  },
+  {
+   "name": "データベース\\実況\\140.tsv",
+   "bytes": 2992,
+   "sha256": "a26f32f90667a9b16f718739ef5def3f95d5577183bd44538dbd8bb04f7ca225"
+  },
+  {
+   "name": "データベース\\実況\\140分岐.tsv",
+   "bytes": 3359,
+   "sha256": "ba7ecc41e5dcc09aa9096419c1d4c79cba7be97e75a0b7fd0a5a13f4da490dfa"
+  },
+  {
+   "name": "データベース\\実況\\141.tsv",
+   "bytes": 6073,
+   "sha256": "067873a59bd28ccfa145fb94d699f1c2275b7f44d06acde04da9668ef25499e4"
+  },
+  {
+   "name": "データベース\\実況\\143.tsv",
+   "bytes": 7620,
+   "sha256": "7945667d5dc3b2470b78278ce4b22edc8fc4c83fbaac91eade02ccef5327970d"
+  },
+  {
+   "name": "データベース\\実況\\149.tsv",
+   "bytes": 7321,
+   "sha256": "7265cc732a4c1460f4ec6de46c89c5b985fd7558e9d6d92538ddf449db37573b"
+  },
+  {
+   "name": "データベース\\実況\\151.tsv",
+   "bytes": 8413,
+   "sha256": "999f407fdda589416312b66442d5ca837f3afe4d300e01ead36768c78e82596d"
+  },
+  {
+   "name": "データベース\\実況\\153.tsv",
+   "bytes": 4548,
+   "sha256": "6cae91f8f3756733ed4dea5f5ebe8cbe0a3e4cc5e834fa05dd9ae718f4d7da4e"
+  },
+  {
+   "name": "データベース\\実況\\154.tsv",
+   "bytes": 2075,
+   "sha256": "d175271cf9ca3c7fd5b9e4153c9307ac04400949f478ed3bf2f5766000712381"
+  },
+  {
+   "name": "データベース\\実況\\154分岐.tsv",
+   "bytes": 2325,
+   "sha256": "e09f2485afd7d8c2898d4232e67d8b76be1c77aeadccc540c36444a28dee9c03"
+  },
+  {
+   "name": "データベース\\実況\\156.tsv",
+   "bytes": 6741,
+   "sha256": "86a3bdda2745c9d1cc6c85b76f9c89cab765f8f1525883b7f2d4a704ad946895"
+  },
+  {
+   "name": "データベース\\実況\\157.tsv",
+   "bytes": 2876,
+   "sha256": "a450d4b8883d1a2caa2e33dfee8c4555d17d73adc673fa262deefce67f72b5d9"
+  },
+  {
+   "name": "データベース\\実況\\158.tsv",
+   "bytes": 2605,
+   "sha256": "034162056ad83265d7ef5daf97ab014955752319c715bb554c64ab737f7d9b0a"
+  },
+  {
+   "name": "データベース\\実況\\160.tsv",
+   "bytes": 3874,
+   "sha256": "2acb58ed580c61469afefb9f72300ae56e30857b9d2a2655d51373b8a163c574"
+  },
+  {
+   "name": "データベース\\実況\\160分岐.tsv",
+   "bytes": 4060,
+   "sha256": "0cbf5e4c5a05d5c5ed751f9453698be2762f4b5f3314885a4c30e75fe3bfd23b"
+  },
+  {
+   "name": "データベース\\実況\\163.tsv",
+   "bytes": 4200,
+   "sha256": "017edacac21da374c7fa2a231936f61c4b1baf2f3ec92cb79a50236081d33904"
+  },
+  {
+   "name": "データベース\\実況\\164.tsv",
+   "bytes": 3032,
+   "sha256": "1a72bdb3b92db68cdd0b3fcc0883919973c0ce982fa2bfa28155f46520623f9c"
+  },
+  {
+   "name": "データベース\\実況\\168.tsv",
+   "bytes": 2708,
+   "sha256": "5c04adbee309e60a3e5b5b02516c07e2346cedac348146f169057483c32558e5"
+  },
+  {
+   "name": "データベース\\実況\\169.tsv",
+   "bytes": 3796,
+   "sha256": "79488c475ef1483c180af94c082600df29f32ba28febb42c989e688dca2b42b5"
+  },
+  {
+   "name": "データベース\\実況\\171.tsv",
+   "bytes": 7252,
+   "sha256": "fd64f88d38a471d12faf609ad75fcdc68568648cc63b9359dc386fcaaddabe44"
+  },
+  {
+   "name": "データベース\\実況\\172.tsv",
+   "bytes": 5236,
+   "sha256": "abbef1d7f70b4489e66cde28118c6455c7508f8088086e2922bdc1dea2912b8f"
+  },
+  {
+   "name": "データベース\\実況\\173.tsv",
+   "bytes": 4307,
+   "sha256": "b2ec3a10b4bd8c57bedc771a503097e294d621490f1ff10378adb32842d3297e"
+  },
+  {
+   "name": "データベース\\実況\\177.tsv",
+   "bytes": 2589,
+   "sha256": "ecbeba7574e1509a3951cbd6f0ccd567823450d12d1b99ba134afde70ea77104"
+  },
+  {
+   "name": "データベース\\実況\\195.tsv",
+   "bytes": 2252,
+   "sha256": "d01c604df27832714345347e5b699871c0ec38df6f15464014f94322dc000f15"
+  },
+  {
+   "name": "データベース\\実況\\203.tsv",
+   "bytes": 1409,
+   "sha256": "616290953d687673c6faf15ed3b2585846602a1659e2b3e74e341ae4d4cbf129"
+  },
+  {
+   "name": "データベース\\実況\\204.tsv",
+   "bytes": 4092,
+   "sha256": "d2c9716ae6f919b149db29b033094a7caee38069eca5a3dc34627c2d0e7f30cd"
+  },
+  {
+   "name": "データベース\\実況\\306.tsv",
+   "bytes": 1934,
+   "sha256": "00b62ba4006bdf2d14ec2f76e41dbe70c0a92c8d0338d035389cb1b61ee242fa"
+  },
+  {
+   "name": "データベース\\実況\\85.tsv",
+   "bytes": 6077,
+   "sha256": "365ff35087491f1d96cb8cfc9c3f1668c0cbf13e869733b5455e9f59e02b0f6b"
+  },
+  {
+   "name": "データベース\\実況\\_解禁テーブル.tsv",
+   "bytes": 1084,
+   "sha256": "e00a020b8ca8e29c2c681cc99ed66a541195476e2278c34886a41d5527fdf829"
+  },
+  {
+   "name": "データベース\\後白河糸織.tsv",
+   "bytes": 568,
+   "sha256": "6f1171e649562ef4fad7b1ccdaf84b50007d8df1732b0a1e56c6eec4c439e081"
+  },
+  {
+   "name": "データベース\\新村エリカ.tsv",
+   "bytes": 5205,
+   "sha256": "854914e2cb634be434b8e1407260c0b8bd5d99ba8b3ae2040f22e4f5485034af"
+  },
+  {
+   "name": "データベース\\新村サクラ.tsv",
+   "bytes": 5911,
+   "sha256": "c88cf4fcdb545e84b61963c1277fbb49c48fff6f3f9ebc8f9457292567d4f4b8"
+  },
+  {
+   "name": "データベース\\新村夏菜.tsv",
+   "bytes": 5553,
+   "sha256": "ae1b3819f747992eb743136ee6418ab149c4091b95a88a5d61650f7018fb6dba"
+  },
+  {
+   "name": "データベース\\新村幸太郎.tsv",
+   "bytes": 5440,
+   "sha256": "5d6767df995628fc8afed59204538b90be786b1950085aa2c07ba7c97e71a925"
+  },
+  {
+   "name": "データベース\\新村春花.tsv",
+   "bytes": 11657,
+   "sha256": "6d91246e7a423bf6c04dce2a11a781ac518023bbe5306e0fe4db9d465d607302"
+  },
+  {
+   "name": "データベース\\新村栄一郎.tsv",
+   "bytes": 4243,
+   "sha256": "20de695966bca34d8e974e236c2f2e12ddbe93b7a79543e22f94b694d1c8e385"
+  },
+  {
+   "name": "データベース\\新村美冬.tsv",
+   "bytes": 11681,
+   "sha256": "f3e9cf022ae840a2a8ec893d6f06d63cd920fde7a152c273e011cd3c420727c1"
+  },
+  {
+   "name": "データベース\\新村茅萱.tsv",
+   "bytes": 11196,
+   "sha256": "93533a12aecaaa069a59ed553fba6309c094fda9b10e1c18d1e186312f5b0e91"
+  },
+  {
+   "name": "データベース\\歌詞.tsv",
+   "bytes": 2277,
+   "sha256": "350e210b13eeba13003bfb6fd153d58a17e255cecfa8415b2b536f0111aafcb8"
+  },
+  {
+   "name": "データベース\\注意.tsv",
+   "bytes": 3039,
+   "sha256": "2d315544ac42d2554f00f73c31818eaf5fedd45d0dd37b1ed824448c368731c4"
+  },
+  {
+   "name": "データベース\\源宗綱.tsv",
+   "bytes": 470,
+   "sha256": "a25869381e812ef04d7b6f175b4ae99642d61f00f8ac7d309f109f0231ddce05"
+  },
+  {
+   "name": "データベース\\糸.tsv",
+   "bytes": 3162,
+   "sha256": "1aa254e00156c28c0f15e968b63cc38d43a68b648a67ad92f6a4b1acc98417da"
+  },
+  {
+   "name": "データベース\\編.tsv",
+   "bytes": 177,
+   "sha256": "32b45d3dc71ddf990db8c8dbc5ac3c29e86797cb9cd9855dc517dd7d5e7ae6fc"
+  },
+  {
+   "name": "データベース\\裏ルート.tsv",
+   "bytes": 2635,
+   "sha256": "72ddc9ffe75c973857e2a3b0412441f92c5cc3f2592d3931caa0c5eab06d1576"
+  },
+  {
+   "name": "データベース\\足軽.tsv",
+   "bytes": 1542,
+   "sha256": "051478f8f16a04b5d33c1320e40fecd2d00fdc73efe04cbaaa01cc6caf26b4f0"
+  },
+  {
+   "name": "データベース\\雑談リスト.tsv",
+   "bytes": 345071,
+   "sha256": "604aeb63ff79da40bb6c8cf842cf01115a55c30486562fa87a899d0dff2d93f1"
+  },
+  {
+   "name": "データベース\\雑談リスト2.tsv",
+   "bytes": 237194,
+   "sha256": "83ecc5889772134523c3c77441e41b1fbc24cb76105a3348b97cb5d5f18abe7d"
+  },
+  {
+   "name": "データベース\\雑談リスト3.tsv",
+   "bytes": 58744,
+   "sha256": "6c2ee70c1da267f799e0ae546fa04a54c1597f4e0d0e687a49c21fd1fe495661"
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+# 压缩包 / 临时文件
+*.zip
+*.7z
+*.rar
+.DS_Store
+Thumbs.db
+~$*
+*.tmp

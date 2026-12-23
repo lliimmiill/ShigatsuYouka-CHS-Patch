@@ -3,7 +3,7 @@
 ![补丁封面](assets/cover.png)
 
 > **本补丁纯免费。如果你是付费下载到的，恭喜你被骗了。**
-> 作者主页：https://github.com/zixuanhe46-svg
+> 作者主页：https://github.com/lliimmiill
 
 ## 一、适用前提（请务必先读）
 
@@ -32,7 +32,7 @@
 
 完整文件清单与逐文件哈希见 `补丁清单.json`，可用于校验完整性。
 
-> 标题封面右侧中部已写入署名：「本补丁包纯免费」「如果你是付费下载，恭喜你被骗了」与作者主页 `https://github.com/zixuanhe46-svg`。
+> 标题封面右侧中部已写入署名：「本补丁包纯免费」「如果你是付费下载，恭喜你被骗了」与作者主页 `https://github.com/lliimmiill`。
 
 ## 四、补丁不包含的内容
 
